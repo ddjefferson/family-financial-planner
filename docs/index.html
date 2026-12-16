@@ -63,6 +63,29 @@
       <ul id="bars" class="bars"></ul>
     </div>
 
+    <div class="card" id="home">
+      <h2>What home can you afford?</h2>
+      <p class="small">Uses your pay above (plus VA compensation) in <strong class="home-state"></strong>, with state property tax and insurance averages.</p>
+      <div class="home-grid">
+        <label for="debts">Monthly debt payments (cards, car, student loans)</label>
+        <input id="debts" type="number" inputmode="numeric" min="0" step="50" value="500">
+        <label for="down">Down payment</label>
+        <input id="down" type="number" inputmode="numeric" min="0" step="1000" value="20000">
+        <label for="loantype">Loan type</label>
+        <select id="loantype"><option value="conventional">Conventional (30-year)</option><option value="va">VA loan (30-year)</option></select>
+        <label for="rate">Interest rate <output id="rate-out"></output></label>
+        <input id="rate" type="range" min="3" max="10" step="0.05" value="7.23">
+        <label for="hoa">Monthly HOA dues</label>
+        <input id="hoa" type="number" inputmode="numeric" min="0" step="25" value="0">
+      </div>
+      <p class="big" id="home-price"></p>
+      <p id="home-rule"></p>
+      <ul id="home-breakdown"></ul>
+      <p id="home-va"></p>
+      <p id="home-rate"></p>
+      <p id="home-median"></p>
+    </div>
+
     <div class="card">
       <h2>What changes if...</h2>
       <p id="addchild"></p>

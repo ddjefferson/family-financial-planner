@@ -6,6 +6,8 @@ import { stateTaxData } from "./state-tax.js";
 import { federalData } from "./data.js";
 import { baselineData, rppData, premiumData, childcareData } from "./cost-of-living.js";
 import { vaData } from "./va.js";
+import { propertyTaxData, insuranceData } from "./housing.js";
+import { mortgageRates } from "./rates.js";
 const stateName = (c) => stateTaxData.states[c].name;
 export function buildDashboard(i) {
     const children = i.kids.under6 + i.kids.school;
@@ -45,6 +47,9 @@ export function sourcesAndAssumptions() {
             { name: "Employee share of family health premiums by state, " + premiumData.tableYear + " (KFF)", asOf: premiumData.retrievedOn, url: premiumData.source.url },
             { name: "Child care prices by state, " + childcareData.studyYear + " dollars (US Dept. of Labor Women's Bureau)", asOf: childcareData.retrievedOn, url: childcareData.source.url },
             { name: "VA disability compensation rates (VA.gov), effective " + vaData.effectiveDate, asOf: vaData.retrievedOn, url: vaData.source.url },
+            { name: "Mortgage rates, national average (Freddie Mac)", asOf: mortgageRates.pmms.asOf, url: mortgageRates.pmms.source.url },
+            { name: "Property tax rates, " + propertyTaxData.referencePeriod + " (Census ACS, via PropertyShark)", asOf: propertyTaxData.retrievedOn, url: propertyTaxData.source.url },
+            { name: "Homeowners insurance averages, " + insuranceData.referencePeriod + " (Insurance.com / Quadrant; commercial source)", asOf: insuranceData.retrievedOn, url: insuranceData.source.url },
             { name: "Certified nurse-midwife wages, national, May 2024 (BLS via O*NET)", asOf: "2026-12-16", url: "https://www.onetonline.org/link/localwages/29-1161.00" },
         ],
         assumptions: [
@@ -53,6 +58,7 @@ export function sourcesAndAssumptions() {
             "Taxes assume married filing jointly with the standard deduction. State rules omit dependent credits and local taxes.",
             "Spouse 2 nurse-midwife pay is the national median; state-level pay is not yet sourced.",
             "Health insurance uses the state employee share of employer family premiums (employer-sponsored coverage assumed); child care follows 2022 state median market prices for center-based care (family care where a state lacks center data); other health costs and housing use national averages scaled by state price levels, not local quotes.",
+            "Home affordability uses the 28% housing and 36% total-debt guideline on pay plus VA compensation, a 30-year fixed loan, state median property tax rates and average insurance premiums. Your county, city and the specific home can differ a lot. Alaska's tax rate is flagged because its source figures disagree.",
             ...baselineData.caveats,
         ],
         disclaimer: "Educational planning estimate only. It is not individualized tax, legal, investment or financial advice. A licensed planner or CPA can account for details this tool does not.",

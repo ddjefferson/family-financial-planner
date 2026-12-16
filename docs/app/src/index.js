@@ -8,3 +8,4 @@ export * from "./occupations.js";
 export * from "./rates.js";
 export * from "./cost-of-living.js";
 export * from "./dashboard.js";
+export * from "./housing.js";

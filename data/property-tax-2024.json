@@ -1,0 +1,269 @@
+{
+ "referencePeriod": "ACS 2020-2024 5-year estimates",
+ "retrievedOn": "2026-12-16",
+ "source": {
+  "name": "U.S. Census Bureau ACS 5-year, effective rate = median real estate taxes / median home value, as tabulated by PropertyShark",
+  "url": "https://www.propertyshark.com/info/property-taxes-by-state/"
+ },
+ "note": "State medians on owner-occupied homes. Real bills vary a lot by county and city. The rate printed by the source is used.",
+ "flags": [
+  "Alaska: printed rate 1.11% but median tax / median value = 0.21%"
+ ],
+ "states": {
+  "HI": {
+   "effectiveRate": 0.0027,
+   "medianHomeValue": 839100,
+   "medianTaxPaid": 2239
+  },
+  "AL": {
+   "effectiveRate": 0.0038,
+   "medianHomeValue": 209900,
+   "medianTaxPaid": 788
+  },
+  "NV": {
+   "effectiveRate": 0.0047,
+   "medianHomeValue": 435400,
+   "medianTaxPaid": 2027
+  },
+  "AZ": {
+   "effectiveRate": 0.0048,
+   "medianHomeValue": 394500,
+   "medianTaxPaid": 1879
+  },
+  "CO": {
+   "effectiveRate": 0.0048,
+   "medianHomeValue": 539400,
+   "medianTaxPaid": 2602
+  },
+  "SC": {
+   "effectiveRate": 0.0048,
+   "medianHomeValue": 259000,
+   "medianTaxPaid": 1251
+  },
+  "ID": {
+   "effectiveRate": 0.0049,
+   "medianHomeValue": 418600,
+   "medianTaxPaid": 2038
+  },
+  "DE": {
+   "effectiveRate": 0.005,
+   "medianHomeValue": 352000,
+   "medianTaxPaid": 1768
+  },
+  "TN": {
+   "effectiveRate": 0.005,
+   "medianHomeValue": 286700,
+   "medianTaxPaid": 1442
+  },
+  "UT": {
+   "effectiveRate": 0.0052,
+   "medianHomeValue": 489400,
+   "medianTaxPaid": 2525
+  },
+  "WV": {
+   "effectiveRate": 0.0053,
+   "medianHomeValue": 162600,
+   "medianTaxPaid": 865
+  },
+  "AR": {
+   "effectiveRate": 0.0055,
+   "medianHomeValue": 188000,
+   "medianTaxPaid": 1040
+  },
+  "LA": {
+   "effectiveRate": 0.0055,
+   "medianHomeValue": 216500,
+   "medianTaxPaid": 1180
+  },
+  "WY": {
+   "effectiveRate": 0.0057,
+   "medianHomeValue": 309700,
+   "medianTaxPaid": 1767
+  },
+  "DC": {
+   "effectiveRate": 0.0058,
+   "medianHomeValue": 737100,
+   "medianTaxPaid": 4312
+  },
+  "NC": {
+   "effectiveRate": 0.0066,
+   "medianHomeValue": 288900,
+   "medianTaxPaid": 1896
+  },
+  "CA": {
+   "effectiveRate": 0.007,
+   "medianHomeValue": 734700,
+   "medianTaxPaid": 5124
+  },
+  "NM": {
+   "effectiveRate": 0.007,
+   "medianHomeValue": 248100,
+   "medianTaxPaid": 1731
+  },
+  "MS": {
+   "effectiveRate": 0.0072,
+   "medianHomeValue": 169800,
+   "medianTaxPaid": 1215
+  },
+  "MT": {
+   "effectiveRate": 0.0072,
+   "medianHomeValue": 375800,
+   "medianTaxPaid": 2693
+  },
+  "VA": {
+   "effectiveRate": 0.0073,
+   "medianHomeValue": 383700,
+   "medianTaxPaid": 2790
+  },
+  "IN": {
+   "effectiveRate": 0.0074,
+   "medianHomeValue": 218200,
+   "medianTaxPaid": 1614
+  },
+  "KY": {
+   "effectiveRate": 0.0075,
+   "medianHomeValue": 205600,
+   "medianTaxPaid": 1544
+  },
+  "FL": {
+   "effectiveRate": 0.0076,
+   "medianHomeValue": 359000,
+   "medianTaxPaid": 2730
+  },
+  "GA": {
+   "effectiveRate": 0.0077,
+   "medianHomeValue": 303300,
+   "medianTaxPaid": 2341
+  },
+  "OK": {
+   "effectiveRate": 0.008,
+   "medianHomeValue": 199800,
+   "medianTaxPaid": 1599
+  },
+  "OR": {
+   "effectiveRate": 0.0081,
+   "medianHomeValue": 477600,
+   "medianTaxPaid": 3876
+  },
+  "WA": {
+   "effectiveRate": 0.0081,
+   "medianHomeValue": 564600,
+   "medianTaxPaid": 4556
+  },
+  "MO": {
+   "effectiveRate": 0.0085,
+   "medianHomeValue": 230300,
+   "medianTaxPaid": 1948
+  },
+  "MD": {
+   "effectiveRate": 0.0097,
+   "medianHomeValue": 419900,
+   "medianTaxPaid": 4093
+  },
+  "ND": {
+   "effectiveRate": 0.0099,
+   "medianHomeValue": 249900,
+   "medianTaxPaid": 2468
+  },
+  "ME": {
+   "effectiveRate": 0.0102,
+   "medianHomeValue": 296600,
+   "medianTaxPaid": 3036
+  },
+  "MN": {
+   "effectiveRate": 0.0102,
+   "medianHomeValue": 329300,
+   "medianTaxPaid": 3357
+  },
+  "SD": {
+   "effectiveRate": 0.0106,
+   "medianHomeValue": 257400,
+   "medianTaxPaid": 2724
+  },
+  "MA": {
+   "effectiveRate": 0.0107,
+   "medianHomeValue": 562100,
+   "medianTaxPaid": 5992
+  },
+  "AK": {
+   "effectiveRate": 0.0111,
+   "medianHomeValue": 352900,
+   "medianTaxPaid": 738
+  },
+  "RI": {
+   "effectiveRate": 0.0121,
+   "medianHomeValue": 404200,
+   "medianTaxPaid": 4900
+  },
+  "MI": {
+   "effectiveRate": 0.0125,
+   "medianHomeValue": 231600,
+   "medianTaxPaid": 2904
+  },
+  "KS": {
+   "effectiveRate": 0.0129,
+   "medianHomeValue": 217200,
+   "medianTaxPaid": 2798
+  },
+  "PA": {
+   "effectiveRate": 0.013,
+   "medianHomeValue": 254500,
+   "medianTaxPaid": 3311
+  },
+  "OH": {
+   "effectiveRate": 0.0131,
+   "medianHomeValue": 214800,
+   "medianTaxPaid": 2822
+  },
+  "IA": {
+   "effectiveRate": 0.0139,
+   "medianHomeValue": 208000,
+   "medianTaxPaid": 2897
+  },
+  "WI": {
+   "effectiveRate": 0.0142,
+   "medianHomeValue": 266500,
+   "medianTaxPaid": 3792
+  },
+  "NE": {
+   "effectiveRate": 0.0149,
+   "medianHomeValue": 238600,
+   "medianTaxPaid": 3549
+  },
+  "TX": {
+   "effectiveRate": 0.0149,
+   "medianHomeValue": 283800,
+   "medianTaxPaid": 4232
+  },
+  "NY": {
+   "effectiveRate": 0.0155,
+   "medianHomeValue": 423800,
+   "medianTaxPaid": 6582
+  },
+  "VT": {
+   "effectiveRate": 0.0159,
+   "medianHomeValue": 316600,
+   "medianTaxPaid": 5039
+  },
+  "NH": {
+   "effectiveRate": 0.0166,
+   "medianHomeValue": 402500,
+   "medianTaxPaid": 6667
+  },
+  "CT": {
+   "effectiveRate": 0.0181,
+   "medianHomeValue": 366900,
+   "medianTaxPaid": 6643
+  },
+  "IL": {
+   "effectiveRate": 0.0201,
+   "medianHomeValue": 263300,
+   "medianTaxPaid": 5298
+  },
+  "NJ": {
+   "effectiveRate": 0.0211,
+   "medianHomeValue": 454400,
+   "medianTaxPaid": 9590
+  }
+ }
+}
