@@ -1,4 +1,5 @@
-import { buildDashboard, homeAffordability, mortgageRates, sourcesAndAssumptions, stateCodes, stateTaxData, VA_RATINGS } from "./app/src/index.js?v=3";
+import { createSession, seal, open as openVault, buildDashboard, homeAffordability, mortgageRates, sourcesAndAssumptions, stateCodes, stateTaxData, VA_RATINGS } from "./app/src/index.js?v=4";
+import { loadEnvelope, saveEnvelope, clearEnvelope } from "./storage.js";
 
 const $ = (id) => document.getElementById(id);
 const usd = (n) => (n < 0 ? "-" : "") + "$" + Math.abs(Math.round(n)).toLocaleString("en-US");
@@ -112,3 +113,70 @@ list($("sources"), info.sources, (x) => {
 list($("assumptions"), info.assumptions, li);
 $("disclaimer").textContent = info.disclaimer;
 render();
+
+
+// ---- Saved plans (encrypted, local only) ----
+const FIELDS = ["state", "under6", "school", "savings", "wages1", "wages2", "va", "debts", "down", "loantype", "rate", "hoa"];
+function snapshot() {
+  const o = { comfort: document.querySelector("input[name=comfort]:checked").value, cnm: $("cnm").checked };
+  for (const f of FIELDS) o[f] = $(f).value;
+  return o;
+}
+function restore(o) {
+  for (const f of FIELDS) if (o[f] !== undefined) $(f).value = o[f];
+  if (o.comfort) { const r = document.querySelector(`input[name=comfort][value=${CSS.escape(o.comfort)}]`); if (r) r.checked = true; }
+  if (typeof o.cnm === "boolean") $("cnm").checked = o.cnm;
+  render();
+}
+let session = null, plans = [];
+const msg = (t, bad) => { $("vault-msg").textContent = t; $("vault-msg").className = "small" + (bad ? " bad" : ""); };
+async function persist() { await saveEnvelope(await seal(session, { scenarios: plans })); }
+function showVault() {
+  $("vault-open").hidden = !session;
+  list($("plans"), plans, (p) => {
+    const item = document.createElement("li");
+    const t = document.createElement("span"); t.textContent = `${p.name} (${new Date(p.savedAt).toLocaleDateString()}) `;
+    const l = document.createElement("button"); l.type = "button"; l.textContent = "Load"; l.onclick = () => { restore(p.inputs); msg(`Loaded "${p.name}".`); };
+    const d = document.createElement("button"); d.type = "button"; d.textContent = "Delete";
+    d.onclick = async () => { plans = plans.filter((x) => x.id !== p.id); await persist(); showVault(); };
+    item.append(t, l, " ", d); return item;
+  });
+}
+async function labelUnlock() { $("unlock").textContent = (await loadEnvelope()) ? "Unlock saved plans" : "Start saving plans"; }
+$("unlock").onclick = async () => {
+  try {
+    msg("Working...");
+    const env = await loadEnvelope();
+    if (env) { const r = await openVault(env, $("pass").value); session = r.session; plans = r.value.scenarios ?? []; }
+    else { session = await createSession($("pass").value); plans = []; await persist(); }
+    $("pass").value = ""; msg("Unlocked. Plans stay encrypted on this device."); showVault(); labelUnlock();
+  } catch (e) { msg(e.message, true); }
+};
+$("save-plan").onclick = async () => {
+  const name = $("plan-name").value.trim() || "My plan";
+  plans = [{ id: crypto.randomUUID(), name, savedAt: new Date().toISOString(), inputs: snapshot() }, ...plans];
+  await persist(); showVault(); msg(`Saved "${name}".`);
+};
+$("lock").onclick = () => { session = null; plans = []; showVault(); msg("Locked."); };
+$("export").onclick = async () => {
+  const env = await seal(session, { scenarios: plans });
+  const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([JSON.stringify(env)], { type: "application/json" }));
+  a.download = "family-planner-backup.json"; a.click(); URL.revokeObjectURL(a.href);
+  msg("Backup downloaded. It is encrypted; you need the same passphrase to open it.");
+};
+$("import").onchange = async (ev) => {
+  const file = ev.target.files[0]; ev.target.value = ""; if (!file) return;
+  const pass = prompt("Passphrase for this backup:"); if (pass === null) return;
+  try {
+    const r = await openVault(JSON.parse(await file.text()), pass);
+    const incoming = r.value.scenarios ?? [];
+    const have = new Set(plans.map((p) => p.id));
+    plans = [...plans, ...incoming.filter((p) => !have.has(p.id))];
+    await persist(); showVault(); msg(`Imported ${incoming.length} plan(s).`);
+  } catch (e) { msg(e.message, true); }
+};
+$("wipe").onclick = async () => {
+  if (!confirm("Delete every saved plan on this device? This cannot be undone.")) return;
+  await clearEnvelope(); session = null; plans = []; showVault(); labelUnlock(); msg("All saved plans deleted.");
+};
+labelUnlock(); showVault();

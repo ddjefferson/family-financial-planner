@@ -97,6 +97,31 @@
       <div><h2>Highest cost states</h2><ol id="costly"></ol></div>
     </div>
 
+    <div class="card" id="vault">
+      <h2>Save your plan</h2>
+      <p class="small">Plans are encrypted with your passphrase and stored only in this browser. There is no account and no way to recover a forgotten passphrase.</p>
+      <div class="home-grid">
+        <label for="pass">Passphrase (at least 8 characters)</label>
+        <input id="pass" type="password" autocomplete="off" minlength="8">
+        <button type="button" id="unlock"></button>
+      </div>
+      <p id="vault-msg" class="small" role="status"></p>
+      <div id="vault-open" hidden>
+        <div class="home-grid">
+          <label for="plan-name">Name this plan</label>
+          <input id="plan-name" type="text" maxlength="60" value="My plan">
+          <button type="button" id="save-plan">Save current plan</button>
+        </div>
+        <ul id="plans"></ul>
+        <div class="vault-actions">
+          <button type="button" id="export">Download encrypted backup</button>
+          <label class="filebtn">Import backup <input id="import" type="file" accept="application/json,.json" hidden></label>
+          <button type="button" id="lock">Lock</button>
+          <button type="button" id="wipe" class="danger">Delete all saved plans</button>
+        </div>
+      </div>
+    </div>
+
     <details class="card">
       <summary>Sources and assumptions</summary>
       <ul id="sources"></ul>
@@ -109,6 +134,6 @@
 </main>
 
 <footer class="foot"><p>Runs entirely in your browser. Nothing you enter is sent anywhere.</p></footer>
-<script type="module" src="app.js?v=3"></script>
+<script type="module" src="app.js?v=4"></script>
 </body>
 </html>

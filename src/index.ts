@@ -9,3 +9,4 @@ export * from "./rates.ts";
 export * from "./cost-of-living.ts";
 export * from "./dashboard.ts";
 export * from "./housing.ts";
+export * from "./vault.ts";

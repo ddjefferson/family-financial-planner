@@ -39,3 +39,9 @@ details ul{padding-left:20px}details a{color:var(--brand)}
 .home-grid { display: grid; gap: .4rem; margin: .75rem 0; }
 .home-grid input, .home-grid select { width: 100%; }
 #home-breakdown { padding-left: 1.2rem; }
+
+#vault button, .filebtn { margin: .25rem .25rem .25rem 0; padding: .5rem .9rem; border-radius: .5rem; border: 1px solid currentColor; background: transparent; color: inherit; cursor: pointer; font: inherit; }
+.filebtn { display: inline-block; }
+#vault .danger { border-color: #c0392b; color: #c0392b; }
+#vault .bad { color: #c0392b; }
+#plans { padding-left: 1.2rem; }

@@ -9,7 +9,8 @@ Educational planning tool for couples planning a family. Not individualized tax,
 - `src/cost-of-living.ts` — national BLS spending for a couple + children, adjusted by BEA price levels per state, comfort setting and savings rate; `incomeNeeded` and `rankStates` give the gross wages a household needs in each state.
 - `src/mortgage.ts` — amortization, PITI + PMI, VA loan handling, 28/36 affordability, 1-point rate impact.
 - `src/housing.ts` — home affordability by state: property tax and insurance data, VA funding fee fixed-point, rate impact.
-- `tests/` — 54 tests. Run: `npm test` (Node 22+, no dependencies).
+- `src/vault.ts` — AES-256-GCM encryption (PBKDF2 key) for saved plans; `docs/storage.js` keeps only the encrypted envelope in IndexedDB.
+- `tests/` — 57 tests. Run: `npm test` (Node 22+, no dependencies).
 
 ## Web app (M2 quick start)
 Live: https://ddjefferson.github.io/family-financial-planner/
