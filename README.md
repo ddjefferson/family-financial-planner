@@ -11,6 +11,8 @@ Educational planning tool for couples planning a family. Not individualized tax,
 - `tests/` — 44 tests. Run: `npm test` (Node 22+, no dependencies).
 
 ## Web app (M2 quick start)
+Live: https://ddjefferson.github.io/family-financial-planner/
+
 `docs/` is a static site (no backend; runs in the browser). Rebuild the engine for the browser with `npm run build`, then serve `docs/` (for example `python3 -m http.server -d docs`). GitHub Pages can publish the `docs/` folder directly.
 
 ## Still needed for M1 (see DATA_NEEDED.md)
