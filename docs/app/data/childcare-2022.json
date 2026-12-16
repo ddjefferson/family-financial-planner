@@ -1,0 +1,1040 @@
+{
+    "studyYear": 2022,
+    "retrievedOn": "2026-12-16",
+    "source": {
+        "name": "U.S. DOL Women's Bureau, National Database of Childcare Prices: State-Level Estimates and Affordability Rankings 2022 (XLSX)",
+        "url": "https://www.dol.gov/agencies/wb/topics/childcare"
+    },
+    "unit": "median full-time weekly price per child in 2022 dollars (school-age is before/after-school care); multiply by 52 for a year",
+    "ageGroups": {
+        "infant": "0-23 months",
+        "toddler": "24-35 months",
+        "preschool": "36-60 months",
+        "schoolage": "5-12 years"
+    },
+    "note": "Prices come from each state's Market Rate Survey, so they are what providers charge, not what subsidized families pay.",
+    "states": {
+        "AL": {
+            "center": {
+                "infant": 136.01,
+                "toddler": 134.35,
+                "preschool": 125.6,
+                "schoolage": 112.89
+            },
+            "family": {
+                "infant": 135.57,
+                "toddler": 129.69,
+                "preschool": 129.32,
+                "schoolage": 117.4
+            }
+        },
+        "AK": {
+            "center": {
+                "infant": 361.9,
+                "toddler": 337.18,
+                "preschool": 289.75,
+                "schoolage": 122.31
+            },
+            "family": {
+                "infant": 259.61,
+                "toddler": 233.97,
+                "preschool": 229.17,
+                "schoolage": 129.22
+            }
+        },
+        "AZ": {
+            "center": {
+                "infant": 270,
+                "toddler": 210,
+                "preschool": 210,
+                "schoolage": 175
+            },
+            "family": {
+                "infant": 180,
+                "toddler": 171.45,
+                "preschool": 171.45,
+                "schoolage": 150
+            }
+        },
+        "AR": {
+            "center": {
+                "infant": null,
+                "toddler": null,
+                "preschool": null,
+                "schoolage": null
+            },
+            "family": {
+                "infant": null,
+                "toddler": null,
+                "preschool": null,
+                "schoolage": null
+            }
+        },
+        "CA": {
+            "center": {
+                "infant": 379.21,
+                "toddler": 236.33,
+                "preschool": 224.99,
+                "schoolage": 198.58
+            },
+            "family": {
+                "infant": 284.37,
+                "toddler": 238.07,
+                "preschool": 223.63,
+                "schoolage": 186.06
+            }
+        },
+        "CO": {
+            "center": {
+                "infant": 377.4,
+                "toddler": 325.5,
+                "preschool": 276.35,
+                "schoolage": 168.58
+            },
+            "family": {
+                "infant": 246.35,
+                "toddler": 223.65,
+                "preschool": 223.65,
+                "schoolage": 198.35
+            }
+        },
+        "CT": {
+            "center": {
+                "infant": 350,
+                "toddler": 350,
+                "preschool": 285,
+                "schoolage": 120
+            },
+            "family": {
+                "infant": 250,
+                "toddler": 245,
+                "preschool": 245,
+                "schoolage": 140
+            }
+        },
+        "DE": {
+            "center": {
+                "infant": 280.28,
+                "toddler": 199.21,
+                "preschool": 210.26,
+                "schoolage": 106.2
+            },
+            "family": {
+                "infant": 181.67,
+                "toddler": 153.66,
+                "preschool": 155.1,
+                "schoolage": 86.17
+            }
+        },
+        "DC": {
+            "center": {
+                "infant": 490,
+                "toddler": 450.6,
+                "preschool": 392.5,
+                "schoolage": null
+            },
+            "family": {
+                "infant": 400,
+                "toddler": 393.25,
+                "preschool": 368.25,
+                "schoolage": null
+            }
+        },
+        "FL": {
+            "center": {
+                "infant": 225,
+                "toddler": 180,
+                "preschool": 165,
+                "schoolage": 125
+            },
+            "family": {
+                "infant": 175,
+                "toddler": 150,
+                "preschool": 150,
+                "schoolage": 120
+            }
+        },
+        "GA": {
+            "center": {
+                "infant": 205,
+                "toddler": 187.8,
+                "preschool": 179,
+                "schoolage": 82
+            },
+            "family": {
+                "infant": 163,
+                "toddler": 153,
+                "preschool": 154,
+                "schoolage": 77
+            }
+        },
+        "HI": {
+            "center": {
+                "infant": 365.77,
+                "toddler": 263.08,
+                "preschool": 263.08,
+                "schoolage": 54.23
+            },
+            "family": {
+                "infant": 207.69,
+                "toddler": 207.69,
+                "preschool": 207.69,
+                "schoolage": null
+            }
+        },
+        "ID": {
+            "center": {
+                "infant": 166.41,
+                "toddler": 154.45,
+                "preschool": 140.26,
+                "schoolage": 134.66
+            },
+            "family": {
+                "infant": 130,
+                "toddler": 131.69,
+                "preschool": 120.92,
+                "schoolage": 118.96
+            }
+        },
+        "IL": {
+            "center": {
+                "infant": 278.33,
+                "toddler": 220,
+                "preschool": 189.17,
+                "schoolage": 81.45
+            },
+            "family": {
+                "infant": 207.77,
+                "toddler": 193.58,
+                "preschool": 176.13,
+                "schoolage": 52.1
+            }
+        },
+        "IN": {
+            "center": {
+                "infant": null,
+                "toddler": null,
+                "preschool": null,
+                "schoolage": null
+            },
+            "family": {
+                "infant": null,
+                "toddler": null,
+                "preschool": null,
+                "schoolage": null
+            }
+        },
+        "IA": {
+            "center": {
+                "infant": 165.98,
+                "toddler": 143.02,
+                "preschool": 143.02,
+                "schoolage": 114.42
+            },
+            "family": {
+                "infant": 111.9,
+                "toddler": 110.06,
+                "preschool": 110.06,
+                "schoolage": 106.18
+            }
+        },
+        "KS": {
+            "center": {
+                "infant": 157.33,
+                "toddler": 148,
+                "preschool": 137.6,
+                "schoolage": 84.8
+            },
+            "family": {
+                "infant": 120.27,
+                "toddler": 98,
+                "preschool": 98,
+                "schoolage": 98
+            }
+        },
+        "KY": {
+            "center": {
+                "infant": 151.3,
+                "toddler": 134.4,
+                "preschool": 134.4,
+                "schoolage": 125.6
+            },
+            "family": {
+                "infant": 117.73,
+                "toddler": 105.03,
+                "preschool": 105.03,
+                "schoolage": 105.03
+            }
+        },
+        "LA": {
+            "center": {
+                "infant": 153.33,
+                "toddler": 147.27,
+                "preschool": 140.89,
+                "schoolage": 127
+            },
+            "family": {
+                "infant": 136.67,
+                "toddler": 136.67,
+                "preschool": 136.67,
+                "schoolage": 118.16
+            }
+        },
+        "ME": {
+            "center": {
+                "infant": 230,
+                "toddler": 213.33,
+                "preschool": 194,
+                "schoolage": 158.33
+            },
+            "family": {
+                "infant": 181.67,
+                "toddler": 163.33,
+                "preschool": 150,
+                "schoolage": 148.33
+            }
+        },
+        "MD": {
+            "center": {
+                "infant": 327.39,
+                "toddler": 230.78,
+                "preschool": 230.78,
+                "schoolage": 223.43
+            },
+            "family": {
+                "infant": 239.21,
+                "toddler": 204.66,
+                "preschool": 204.66,
+                "schoolage": 177.95
+            }
+        },
+        "MA": {
+            "center": {
+                "infant": 461.55,
+                "toddler": 408.5,
+                "preschool": 310,
+                "schoolage": 210
+            },
+            "family": {
+                "infant": 250,
+                "toddler": 247.6,
+                "preschool": 235,
+                "schoolage": 225
+            }
+        },
+        "MI": {
+            "center": {
+                "infant": 173.2,
+                "toddler": 173.2,
+                "preschool": 155.65,
+                "schoolage": 139.25
+            },
+            "family": {
+                "infant": 182.4,
+                "toddler": 182.4,
+                "preschool": 166.77,
+                "schoolage": 161.3
+            }
+        },
+        "MN": {
+            "center": {
+                "infant": 390,
+                "toddler": 347.56,
+                "preschool": 309,
+                "schoolage": 237
+            },
+            "family": {
+                "infant": 205,
+                "toddler": 181.67,
+                "preschool": 185,
+                "schoolage": 143.33
+            }
+        },
+        "MS": {
+            "center": {
+                "infant": 118.68,
+                "toddler": 108.02,
+                "preschool": 108.02,
+                "schoolage": 101.13
+            },
+            "family": {
+                "infant": null,
+                "toddler": null,
+                "preschool": null,
+                "schoolage": null
+            }
+        },
+        "MO": {
+            "center": {
+                "infant": null,
+                "toddler": null,
+                "preschool": null,
+                "schoolage": null
+            },
+            "family": {
+                "infant": null,
+                "toddler": null,
+                "preschool": null,
+                "schoolage": null
+            }
+        },
+        "MT": {
+            "center": {
+                "infant": 220.81,
+                "toddler": 230.06,
+                "preschool": 197.31,
+                "schoolage": 198.57
+            },
+            "family": {
+                "infant": 177.94,
+                "toddler": 181.9,
+                "preschool": 181.9,
+                "schoolage": 168.31
+            }
+        },
+        "NE": {
+            "center": {
+                "infant": 243.75,
+                "toddler": 226.13,
+                "preschool": 205,
+                "schoolage": 177.08
+            },
+            "family": {
+                "infant": 150,
+                "toddler": 150,
+                "preschool": 150,
+                "schoolage": 150
+            }
+        },
+        "NV": {
+            "center": {
+                "infant": 275.63,
+                "toddler": 240.47,
+                "preschool": 229.27,
+                "schoolage": 212.41
+            },
+            "family": {
+                "infant": 193.88,
+                "toddler": 190.65,
+                "preschool": 172.34,
+                "schoolage": 129.25
+            }
+        },
+        "NH": {
+            "center": {
+                "infant": 300.05,
+                "toddler": 284.61,
+                "preschool": 249.47,
+                "schoolage": 222.89
+            },
+            "family": {
+                "infant": 206.43,
+                "toddler": 192.02,
+                "preschool": 192.02,
+                "schoolage": null
+            }
+        },
+        "NJ": {
+            "center": {
+                "infant": 313.73,
+                "toddler": 302.99,
+                "preschool": 302.99,
+                "schoolage": 146.29
+            },
+            "family": {
+                "infant": 194.38,
+                "toddler": 197.81,
+                "preschool": 185.48,
+                "schoolage": 166.22
+            }
+        },
+        "NM": {
+            "center": {
+                "infant": null,
+                "toddler": null,
+                "preschool": null,
+                "schoolage": null
+            },
+            "family": {
+                "infant": null,
+                "toddler": null,
+                "preschool": null,
+                "schoolage": null
+            }
+        },
+        "NY": {
+            "center": {
+                "infant": 300,
+                "toddler": 277,
+                "preschool": 259,
+                "schoolage": 225
+            },
+            "family": {
+                "infant": 250,
+                "toddler": 220,
+                "preschool": 200,
+                "schoolage": 190
+            }
+        },
+        "NC": {
+            "center": {
+                "infant": 202.52,
+                "toddler": 168.77,
+                "preschool": 133.82,
+                "schoolage": 90.14
+            },
+            "family": {
+                "infant": 173.99,
+                "toddler": 146.44,
+                "preschool": 146.27,
+                "schoolage": 100.43
+            }
+        },
+        "ND": {
+            "center": {
+                "infant": 213.81,
+                "toddler": 194.98,
+                "preschool": 181,
+                "schoolage": 179.72
+            },
+            "family": {
+                "infant": 157.32,
+                "toddler": 148.21,
+                "preschool": 149.42,
+                "schoolage": 156.65
+            }
+        },
+        "OH": {
+            "center": {
+                "infant": 295,
+                "toddler": 265,
+                "preschool": 232,
+                "schoolage": 150
+            },
+            "family": {
+                "infant": 200,
+                "toddler": 190,
+                "preschool": 175,
+                "schoolage": 155
+            }
+        },
+        "OK": {
+            "center": {
+                "infant": 215.46,
+                "toddler": 186.45,
+                "preschool": 186.45,
+                "schoolage": 121.89
+            },
+            "family": {
+                "infant": 156.33,
+                "toddler": 143.52,
+                "preschool": 143.52,
+                "schoolage": 109.46
+            }
+        },
+        "OR": {
+            "center": {
+                "infant": 329.44,
+                "toddler": 302.47,
+                "preschool": 237.04,
+                "schoolage": 86.37
+            },
+            "family": {
+                "infant": 229.63,
+                "toddler": 206.93,
+                "preschool": 193.65,
+                "schoolage": 164.65
+            }
+        },
+        "PA": {
+            "center": {
+                "infant": null,
+                "toddler": null,
+                "preschool": null,
+                "schoolage": null
+            },
+            "family": {
+                "infant": null,
+                "toddler": null,
+                "preschool": null,
+                "schoolage": null
+            }
+        },
+        "RI": {
+            "center": {
+                "infant": 289.59,
+                "toddler": 279.2,
+                "preschool": 245.26,
+                "schoolage": 61.97
+            },
+            "family": {
+                "infant": 254.49,
+                "toddler": 249.15,
+                "preschool": 208.59,
+                "schoolage": 210.98
+            }
+        },
+        "SC": {
+            "center": {
+                "infant": 198.93,
+                "toddler": 185.03,
+                "preschool": 181.12,
+                "schoolage": 137.65
+            },
+            "family": {
+                "infant": 137.53,
+                "toddler": 137.53,
+                "preschool": 133.25,
+                "schoolage": 89.47
+            }
+        },
+        "SD": {
+            "center": {
+                "infant": 150,
+                "toddler": 150,
+                "preschool": 136.4,
+                "schoolage": 120
+            },
+            "family": {
+                "infant": 102.4,
+                "toddler": 102.4,
+                "preschool": 100,
+                "schoolage": 109.2
+            }
+        },
+        "TN": {
+            "center": {
+                "infant": 211.67,
+                "toddler": 146.35,
+                "preschool": 146.35,
+                "schoolage": 76.33
+            },
+            "family": {
+                "infant": 155,
+                "toddler": 128.26,
+                "preschool": 128.26,
+                "schoolage": 105
+            }
+        },
+        "TX": {
+            "center": {
+                "infant": 185,
+                "toddler": 172,
+                "preschool": 167,
+                "schoolage": 156
+            },
+            "family": {
+                "infant": 164,
+                "toddler": 155,
+                "preschool": 153,
+                "schoolage": 144
+            }
+        },
+        "UT": {
+            "center": {
+                "infant": 226.27,
+                "toddler": 183.87,
+                "preschool": 168.06,
+                "schoolage": 163.68
+            },
+            "family": {
+                "infant": 168.18,
+                "toddler": 155.77,
+                "preschool": 147.7,
+                "schoolage": 144.23
+            }
+        },
+        "VT": {
+            "center": {
+                "infant": null,
+                "toddler": null,
+                "preschool": null,
+                "schoolage": null
+            },
+            "family": {
+                "infant": null,
+                "toddler": null,
+                "preschool": null,
+                "schoolage": null
+            }
+        },
+        "VA": {
+            "center": {
+                "infant": 246.72,
+                "toddler": 194.52,
+                "preschool": 186.75,
+                "schoolage": 155.25
+            },
+            "family": {
+                "infant": 178.24,
+                "toddler": 153.01,
+                "preschool": 152.28,
+                "schoolage": 147.95
+            }
+        },
+        "WA": {
+            "center": {
+                "infant": 357.31,
+                "toddler": 249.06,
+                "preschool": 249.06,
+                "schoolage": 199.61
+            },
+            "family": {
+                "infant": 253.85,
+                "toddler": 205.3,
+                "preschool": 209.08,
+                "schoolage": 195.39
+            }
+        },
+        "WV": {
+            "center": {
+                "infant": 167.49,
+                "toddler": 159.1,
+                "preschool": 164.85,
+                "schoolage": 146.45
+            },
+            "family": {
+                "infant": 153.93,
+                "toddler": 159.95,
+                "preschool": 164.84,
+                "schoolage": 136.78
+            }
+        },
+        "WI": {
+            "center": {
+                "infant": 293,
+                "toddler": 258.75,
+                "preschool": 258.75,
+                "schoolage": 205
+            },
+            "family": {
+                "infant": 220,
+                "toddler": 200,
+                "preschool": 200,
+                "schoolage": 180
+            }
+        },
+        "WY": {
+            "center": {
+                "infant": 161.17,
+                "toddler": 155.62,
+                "preschool": 155.62,
+                "schoolage": 126.43
+            },
+            "family": {
+                "infant": 148.87,
+                "toddler": 132.55,
+                "preschool": 132.68,
+                "schoolage": 120.51
+            }
+        }
+    },
+    "population": {
+        "AL": {
+            "infant": 114408,
+            "toddler": 117034,
+            "preschool": 60414,
+            "schoolage": 490246
+        },
+        "AK": {
+            "infant": 19131,
+            "toddler": 19570,
+            "preschool": 10102,
+            "schoolage": 80678
+        },
+        "AZ": {
+            "infant": 157833,
+            "toddler": 161457,
+            "preschool": 83346,
+            "schoolage": 712069
+        },
+        "AR": {
+            "infant": 71079,
+            "toddler": 72711,
+            "preschool": 37534,
+            "schoolage": 311329
+        },
+        "CA": {
+            "infant": 885257,
+            "toddler": 905582,
+            "preschool": 467470,
+            "schoolage": 3899397
+        },
+        "CO": {
+            "infant": 124354,
+            "toddler": 127209,
+            "preschool": 65667,
+            "schoolage": 552780
+        },
+        "CT": {
+            "infant": 71392,
+            "toddler": 73031,
+            "preschool": 37699,
+            "schoolage": 328021
+        },
+        "DE": {
+            "infant": 21164,
+            "toddler": 21650,
+            "preschool": 11176,
+            "schoolage": 91428
+        },
+        "DC": {
+            "infant": 16277,
+            "toddler": 16650,
+            "preschool": 8595,
+            "schoolage": 53565
+        },
+        "FL": {
+            "infant": 432989,
+            "toddler": 442931,
+            "preschool": 228645,
+            "schoolage": 1871385
+        },
+        "GA": {
+            "infant": 249037,
+            "toddler": 254755,
+            "preschool": 131507,
+            "schoolage": 1118132
+        },
+        "HI": {
+            "infant": 33144,
+            "toddler": 33905,
+            "preschool": 17502,
+            "schoolage": 136400
+        },
+        "ID": {
+            "infant": 44130,
+            "toddler": 45143,
+            "preschool": 23303,
+            "schoolage": 204860
+        },
+        "IL": {
+            "infant": 282697,
+            "toddler": 289187,
+            "preschool": 149281,
+            "schoolage": 1248958
+        },
+        "IN": {
+            "infant": 160553,
+            "toddler": 164239,
+            "preschool": 84782,
+            "schoolage": 700945
+        },
+        "IA": {
+            "infant": 74400,
+            "toddler": 76109,
+            "preschool": 39288,
+            "schoolage": 325981
+        },
+        "KS": {
+            "infant": 70749,
+            "toddler": 72374,
+            "preschool": 37360,
+            "schoolage": 314864
+        },
+        "KY": {
+            "infant": 104489,
+            "toddler": 106888,
+            "preschool": 55176,
+            "schoolage": 449014
+        },
+        "LA": {
+            "infant": 113618,
+            "toddler": 116227,
+            "preschool": 59997,
+            "schoolage": 479051
+        },
+        "ME": {
+            "infant": 24767,
+            "toddler": 25336,
+            "preschool": 13079,
+            "schoolage": 111401
+        },
+        "MD": {
+            "infant": 140547,
+            "toddler": 143774,
+            "preschool": 74218,
+            "schoolage": 603482
+        },
+        "MA": {
+            "infant": 137674,
+            "toddler": 140834,
+            "preschool": 72700,
+            "schoolage": 598980
+        },
+        "MI": {
+            "infant": 216699,
+            "toddler": 221674,
+            "preschool": 114430,
+            "schoolage": 944402
+        },
+        "MN": {
+            "infant": 133494,
+            "toddler": 136559,
+            "preschool": 70493,
+            "schoolage": 585264
+        },
+        "MS": {
+            "infant": 69872,
+            "toddler": 71477,
+            "preschool": 36897,
+            "schoolage": 304895
+        },
+        "MO": {
+            "infant": 141189,
+            "toddler": 144430,
+            "preschool": 74556,
+            "schoolage": 609051
+        },
+        "MT": {
+            "infant": 23129,
+            "toddler": 23660,
+            "preschool": 12214,
+            "schoolage": 103607
+        },
+        "NE": {
+            "infant": 49906,
+            "toddler": 51052,
+            "preschool": 26354,
+            "schoolage": 214033
+        },
+        "NV": {
+            "infant": 69816,
+            "toddler": 71419,
+            "preschool": 36867,
+            "schoolage": 308172
+        },
+        "NH": {
+            "infant": 24664,
+            "toddler": 25231,
+            "preschool": 13024,
+            "schoolage": 113013
+        },
+        "NJ": {
+            "infant": 205406,
+            "toddler": 210122,
+            "preschool": 108467,
+            "schoolage": 890452
+        },
+        "NM": {
+            "infant": 45443,
+            "toddler": 46487,
+            "preschool": 23997,
+            "schoolage": 213516
+        },
+        "NY": {
+            "infant": 439774,
+            "toddler": 449871,
+            "preschool": 232228,
+            "schoolage": 1802547
+        },
+        "NC": {
+            "infant": 231189,
+            "toddler": 236497,
+            "preschool": 122082,
+            "schoolage": 1011594
+        },
+        "ND": {
+            "infant": 20273,
+            "toddler": 20739,
+            "preschool": 10705,
+            "schoolage": 81777
+        },
+        "OH": {
+            "infant": 265150,
+            "toddler": 271238,
+            "preschool": 140015,
+            "schoolage": 1145287
+        },
+        "OK": {
+            "infant": 97007,
+            "toddler": 99234,
+            "preschool": 51225,
+            "schoolage": 425776
+        },
+        "OR": {
+            "infant": 84576,
+            "toddler": 86518,
+            "preschool": 44661,
+            "schoolage": 384346
+        },
+        "PA": {
+            "infant": 269920,
+            "toddler": 276117,
+            "preschool": 142534,
+            "schoolage": 1180320
+        },
+        "RI": {
+            "infant": 21235,
+            "toddler": 21723,
+            "preschool": 11214,
+            "schoolage": 91204
+        },
+        "SC": {
+            "infant": 111046,
+            "toddler": 113596,
+            "preschool": 58639,
+            "schoolage": 493688
+        },
+        "SD": {
+            "infant": 22769,
+            "toddler": 23292,
+            "preschool": 12024,
+            "schoolage": 97335
+        },
+        "TN": {
+            "infant": 157816,
+            "toddler": 161439,
+            "preschool": 83336,
+            "schoolage": 674735
+        },
+        "TX": {
+            "infant": 753981,
+            "toddler": 771292,
+            "preschool": 398148,
+            "schoolage": 3299124
+        },
+        "UT": {
+            "infant": 93891,
+            "toddler": 96046,
+            "preschool": 49580,
+            "schoolage": 420858
+        },
+        "VT": {
+            "infant": 11084,
+            "toddler": 11338,
+            "preschool": 5853,
+            "schoolage": 52310
+        },
+        "VA": {
+            "infant": 193706,
+            "toddler": 198153,
+            "preschool": 102289,
+            "schoolage": 831684
+        },
+        "WA": {
+            "infant": 172547,
+            "toddler": 176509,
+            "preschool": 91116,
+            "schoolage": 745637
+        },
+        "WV": {
+            "infant": 35429,
+            "toddler": 36242,
+            "preschool": 18709,
+            "schoolage": 160754
+        },
+        "WI": {
+            "infant": 126065,
+            "toddler": 128959,
+            "preschool": 66570,
+            "schoolage": 564478
+        },
+        "WY": {
+            "infant": 12853,
+            "toddler": 13148,
+            "preschool": 6787,
+            "schoolage": 60064
+        }
+    }
+}

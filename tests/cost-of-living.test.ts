@@ -79,3 +79,19 @@ test("splitting health care preserved the national total", () => {
   assert.ok("healthInsurance" in cats && "healthcareOther" in cats && !("healthcare" in cats));
   assert.ok(Math.abs(cats.healthInsurance.coupleOnly + cats.healthcareOther.coupleOnly - 9464) < 1);
 });
+
+import { childcareLevel, childcareData } from "../src/index.ts";
+test("child care levels cover all 51 jurisdictions with sane values", () => {
+  assert.equal(Object.keys(childcareData.states).length, 51);
+  for (const s of stateCodes) for (const st of ["under6", "school"] as const) { const v = childcareLevel(s, st); assert.ok(v > 0.3 && v < 3, `${s} ${st} ${v}`); }
+});
+test("Massachusetts child care costs more than Mississippi, and DC's missing school-age falls back", () => {
+  assert.ok(childcareLevel("MA", "under6") > 1.5 * childcareLevel("MS", "under6"));
+  assert.equal(childcareLevel("DC", "school"), childcareLevel("DC", "under6"));
+});
+test("child care prices change the cost of a young child, not the childless baseline", () => {
+  const none = { under6: 0, school: 0 }, one = { under6: 1, school: 0 };
+  const hoDiffMA = annualSpending({ state: "MA", kids: one }).byCategory.householdOperations - annualSpending({ state: "MA", kids: none }).byCategory.householdOperations;
+  const hoDiffMS = annualSpending({ state: "MS", kids: one }).byCategory.householdOperations - annualSpending({ state: "MS", kids: none }).byCategory.householdOperations;
+  assert.ok(hoDiffMA > 2 * hoDiffMS);
+});
