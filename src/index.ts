@@ -6,3 +6,4 @@ export * from "./state-tax.ts";
 export * from "./va.ts";
 export * from "./occupations.ts";
 export * from "./rates.ts";
+export * from "./cost-of-living.ts";
