@@ -74,7 +74,7 @@
         <label for="loantype">Loan type</label>
         <select id="loantype"><option value="conventional">Conventional (30-year)</option><option value="va">VA loan (30-year)</option></select>
         <label for="rate">Interest rate <output id="rate-out"></output></label>
-        <input id="rate" type="range" min="3" max="10" step="0.05" value="7.23">
+        <input id="rate" type="range" min="3" max="10" step="0.01" value="7.23">
         <label for="hoa">Monthly HOA dues</label>
         <input id="hoa" type="number" inputmode="numeric" min="0" step="25" value="0">
       </div>
@@ -109,6 +109,6 @@
 </main>
 
 <footer class="foot"><p>Runs entirely in your browser. Nothing you enter is sent anywhere.</p></footer>
-<script type="module" src="app.js?v=2"></script>
+<script type="module" src="app.js?v=3"></script>
 </body>
 </html>

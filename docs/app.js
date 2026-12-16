@@ -1,4 +1,4 @@
-import { buildDashboard, homeAffordability, mortgageRates, sourcesAndAssumptions, stateCodes, stateTaxData, VA_RATINGS } from "./app/src/index.js?v=2";
+import { buildDashboard, homeAffordability, mortgageRates, sourcesAndAssumptions, stateCodes, stateTaxData, VA_RATINGS } from "./app/src/index.js?v=3";
 
 const $ = (id) => document.getElementById(id);
 const usd = (n) => (n < 0 ? "-" : "") + "$" + Math.abs(Math.round(n)).toLocaleString("en-US");
