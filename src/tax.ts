@@ -1,4 +1,5 @@
 import { federalData } from "./data.ts";
+import { stateIncomeTax as stateTaxFor } from "./state-tax.ts";
 import type { Bracket, FederalData, TaxInput, TaxResult } from "./types.ts";
 
 const round2 = (n: number) => Math.round(n * 100) / 100;
@@ -44,7 +45,9 @@ export function computeTax(input: TaxInput, d: FederalData = federalData): TaxRe
   const nonRefundablePart = ctc.total - ctc.refundable;
   const federalIncomeTax = before - nonRefundablePart - ctc.refundable; // may be negative (refund)
   const { socialSecurity, medicare } = ficaFor(input.wages, d);
-  const stateIncomeTax = Math.max(adjustedIncome - d.marriedFilingJointly.standardDeduction, 0) * (input.stateEffectiveRate ?? 0);
+  const stateIncomeTax = input.state
+    ? stateTaxFor(input.state, adjustedIncome)
+    : Math.max(adjustedIncome - d.marriedFilingJointly.standardDeduction, 0) * (input.stateEffectiveRate ?? 0);
   const totalTax = federalIncomeTax + socialSecurity + medicare + stateIncomeTax;
   const netAnnualCash = grossWages - preTax - totalTax + (input.nonTaxableIncome ?? 0);
   return {
@@ -62,7 +65,7 @@ export function computeTax(input: TaxInput, d: FederalData = federalData): TaxRe
  */
 export function grossNeededForNet(
   targetNetCash: number,
-  opts: { qualifyingChildren: number; nonTaxableIncome?: number; stateEffectiveRate?: number; preTaxDeductions?: number; spouse1Share?: number },
+  opts: { qualifyingChildren: number; nonTaxableIncome?: number; state?: string; stateEffectiveRate?: number; preTaxDeductions?: number; spouse1Share?: number },
   d: FederalData = federalData,
 ): number {
   const share = opts.spouse1Share ?? 0.5;

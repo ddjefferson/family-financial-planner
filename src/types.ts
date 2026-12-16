@@ -21,7 +21,9 @@ export interface TaxInput {
   qualifyingChildren: number;
   /** Pre-tax deductions from wages (401k, HSA, health premiums), combined. */
   preTaxDeductions?: number;
-  /** Optional state income tax as an effective rate until state data (M1b) is sourced. */
+  /** Two-letter state code (or DC). Uses data/state-income-tax-2026.json. */
+  state?: string;
+  /** Fallback: flat effective state rate, used only when `state` is not given. */
   stateEffectiveRate?: number;
 }
 export interface TaxResult {

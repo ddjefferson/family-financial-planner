@@ -1,0 +1,18 @@
+{
+  "retrievedOn": "2026-12-15",
+  "effectiveDate": "2026-12-01",
+  "source": { "name": "VA.gov: Current veteran disability compensation rates", "url": "https://www.va.gov/disability/compensation-rates/veteran-rates/" },
+  "sourceStatus": "rates as listed on the VA page at retrieval (page states effective December 1, 2026); parent-dependent rows and spouse Aid and Attendance not modeled except where noted",
+  "monthly": {
+    "10": { "alone": 186.92 },
+    "20": { "alone": 369.50 },
+    "30": { "alone": 572.36, "spouse": 640.36, "oneChild": 617.36, "oneChildSpouse": 690.36, "addChildUnder18": 33.00, "spouseAidAttendance": 62.00 },
+    "40": { "alone": 824.49, "spouse": 915.49, "oneChild": 884.49, "oneChildSpouse": 981.49, "addChildUnder18": 45.00, "spouseAidAttendance": 83.00 },
+    "50": { "alone": 1173.68, "spouse": 1286.68, "oneChild": 1249.68, "oneChildSpouse": 1370.68, "addChildUnder18": 56.00, "spouseAidAttendance": 105.00 },
+    "60": { "alone": 1486.68, "spouse": 1622.68, "oneChild": 1577.68, "oneChildSpouse": 1722.68, "addChildUnder18": 67.00, "spouseAidAttendance": 125.00 },
+    "70": { "alone": 1873.55, "spouse": 2032.55, "oneChild": 1979.55, "oneChildSpouse": 2148.55, "addChildUnder18": 79.00, "spouseAidAttendance": 146.00 },
+    "80": { "alone": 2177.83, "spouse": 2359.83, "oneChild": 2298.83, "oneChildSpouse": 2492.83, "addChildUnder18": 90.00, "spouseAidAttendance": 166.00 },
+    "90": { "alone": 2447.34, "spouse": 2651.34, "oneChild": 2583.34, "oneChildSpouse": 2801.34, "addChildUnder18": 101.00, "spouseAidAttendance": 188.00 },
+    "100": { "alone": 4080.37, "spouse": 4307.87, "oneChild": 4232.51, "oneChildSpouse": 4474.47, "addChildUnder18": 113.04, "spouseAidAttendance": 208.66 }
+  }
+}
