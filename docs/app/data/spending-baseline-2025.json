@@ -58,11 +58,17 @@
             "oldestUnder6": 16726.0,
             "oldest6to17": 19807.0
         },
-        "healthcare": {
-            "coupleOnly": 9464.0,
-            "withChildrenTotal": 8210.0,
-            "oldestUnder6": 7972.0,
-            "oldest6to17": 8098.0
+        "healthInsurance": {
+            "coupleOnly": 6414.0,
+            "withChildrenTotal": 5403.0,
+            "oldestUnder6": 5298.0,
+            "oldest6to17": 5269.0
+        },
+        "healthcareOther": {
+            "coupleOnly": 3050.0,
+            "withChildrenTotal": 2807.0,
+            "oldestUnder6": 2674.0,
+            "oldest6to17": 2829.0
         },
         "entertainment": {
             "coupleOnly": 5102.0,

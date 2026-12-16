@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { nationalSpending, annualSpending, incomeNeeded, rankStates, priceLevel, baselineData, rppData, stateCodes } from "../src/index.ts";
+import { premiumLevel, premiumData, nationalSpending, annualSpending, incomeNeeded, rankStates, priceLevel, baselineData, rppData, stateCodes } from "../src/index.ts";
 
 const sum = (o: Record<string, number>) => Object.values(o).reduce((a, b) => a + b, 0);
 
@@ -63,4 +63,19 @@ test("ranking covers 51 jurisdictions, ascending", () => {
   const r = rankStates({ kids: { under6: 1, school: 1 } });
   assert.equal(r.length, 51);
   for (let i = 1; i < r.length; i++) assert.ok(r[i].grossWagesNeeded >= r[i - 1].grossWagesNeeded);
+});
+
+
+test("health insurance follows the state premium share; other health costs follow prices", () => {
+  assert.ok(premiumLevel("OR") > 1.2 && premiumLevel("CT") < 0.7);
+  assert.equal(Object.keys(premiumData.states).length, 51);
+  const k = { under6: 1, school: 0 };
+  const or = annualSpending({ state: "OR", kids: k }).byCategory.healthInsurance;
+  const ct = annualSpending({ state: "CT", kids: k }).byCategory.healthInsurance;
+  assert.ok(or > ct * 1.8);
+});
+test("splitting health care preserved the national total", () => {
+  const cats = baselineData.annualSpendingByCategory as Record<string, { coupleOnly: number }>;
+  assert.ok("healthInsurance" in cats && "healthcareOther" in cats && !("healthcare" in cats));
+  assert.ok(Math.abs(cats.healthInsurance.coupleOnly + cats.healthcareOther.coupleOnly - 9464) < 1);
 });

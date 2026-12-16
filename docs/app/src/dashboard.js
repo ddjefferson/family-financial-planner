@@ -4,7 +4,7 @@ import { vaAnnualCompensation } from "./va.js";
 import { occupationWages, CERTIFIED_NURSE_MIDWIFE } from "./occupations.js";
 import { stateTaxData } from "./state-tax.js";
 import { federalData } from "./data.js";
-import { baselineData, rppData } from "./cost-of-living.js";
+import { baselineData, rppData, premiumData } from "./cost-of-living.js";
 import { vaData } from "./va.js";
 const stateName = (c) => stateTaxData.states[c].name;
 export function buildDashboard(i) {
@@ -42,6 +42,7 @@ export function sourcesAndAssumptions() {
             { name: "State income tax, 2026 (Tax Foundation; verify with state agency)", asOf: stateTaxData.retrievedOn, url: stateTaxData.sources[0].url },
             { name: "Regional price parities, " + rppData.referencePeriod + " (BEA)", asOf: "2026-12-10 release", url: "https://apps.bea.gov/regional/downloadzip.htm" },
             { name: "Consumer spending by household type, " + baselineData.referencePeriod + " (BLS)", asOf: "2026-12-16", url: "https://www.bls.gov/cex/tables.htm" },
+            { name: "Employee share of family health premiums by state, " + premiumData.tableYear + " (KFF)", asOf: premiumData.retrievedOn, url: premiumData.source.url },
             { name: "VA disability compensation rates (VA.gov), effective " + vaData.effectiveDate, asOf: vaData.retrievedOn, url: vaData.source.url },
             { name: "Certified nurse-midwife wages, national, May 2024 (BLS via O*NET)", asOf: "2026-12-16", url: "https://www.onetonline.org/link/localwages/29-1161.00" },
         ],
@@ -50,7 +51,7 @@ export function sourcesAndAssumptions() {
             "Frugal and generous change only discretionary categories (entertainment, apparel, personal care, other, giving) to 75% and 125%.",
             "Taxes assume married filing jointly with the standard deduction. State rules omit dependent credits and local taxes.",
             "Spouse 2 nurse-midwife pay is the national median; state-level pay is not yet sourced.",
-            "Health care, child care and housing use national averages scaled by state price levels, not local quotes.",
+            "Health insurance uses the state employee share of employer family premiums (employer-sponsored coverage assumed); other health costs, child care and housing use national averages scaled by state price levels, not local quotes.",
             ...baselineData.caveats,
         ],
         disclaimer: "Educational planning estimate only. It is not individualized tax, legal, investment or financial advice. A licensed planner or CPA can account for details this tool does not.",

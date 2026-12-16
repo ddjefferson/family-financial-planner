@@ -40,5 +40,5 @@ test("ranking summary is consistent", () => {
 
 test("sources, assumptions and disclaimer are present", () => {
   const s = sourcesAndAssumptions();
-  assert.ok(s.sources.length >= 6 && s.assumptions.length >= 5 && /not individualized/i.test(s.disclaimer));
+  assert.ok(s.sources.length >= 7 && s.assumptions.length >= 5 && /not individualized/i.test(s.disclaimer));
 });

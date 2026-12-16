@@ -1,5 +1,6 @@
 import rppJson from "../data/rpp-2025.json" with { type: "json" };
 import baselineJson from "../data/spending-baseline-2025.json" with { type: "json" };
+import premiumJson from "../data/health-premiums-2025.json" with { type: "json" };
 import { computeTax, grossNeededForNet } from "./tax.ts";
 import { stateCodes } from "./state-tax.ts";
 
@@ -11,6 +12,8 @@ export const baselineData = baselineJson as unknown as {
   annualSpendingByCategory: Record<string, Cols>; caveats: string[];
 };
 
+export const premiumData = premiumJson as unknown as { tableYear: string; retrievedOn: string; source: { name: string; url: string }; us: { employee: number }; states: Record<string, { employee: number; employer: number; total: number }> };
+
 export type Category = keyof typeof baselineJson.annualSpendingByCategory;
 
 /**
@@ -21,7 +24,7 @@ export type Category = keyof typeof baselineJson.annualSpendingByCategory;
 export const RPP_LINE_FOR: Record<string, RppLine | null> = {
   shelter: "housing", utilities: "utilities",
   food: "goods", apparel: "goods", personalCare: "goods", householdOther: "goods",
-  householdOperations: "otherServices", healthcare: "otherServices", entertainment: "otherServices", education: "otherServices",
+  householdOperations: "otherServices", healthcareOther: "otherServices", healthInsurance: null, entertainment: "otherServices", education: "otherServices",
   transportation: "allItems", other: "allItems", cashContributions: null,
 };
 
@@ -35,6 +38,13 @@ export const DISCRETIONARY: string[] = ["entertainment", "apparel", "personalCar
 
 export interface Kids { under6: number; school: number }
 export interface SpendingOpts { state: string; kids: Kids; comfort?: Comfort; rppLineFor?: Record<string, RppLine | null> }
+
+/** State employee share of family health premiums relative to the U.S. (applies to the health-insurance category). */
+export function premiumLevel(state: string): number {
+  const s = premiumData.states[state.toUpperCase()];
+  if (!s) throw new Error(`Unknown state code: ${state}`);
+  return s.employee / premiumData.us.employee;
+}
 
 /** Price level of a state relative to the U.S. for one BEA line (1.00 = national average). */
 export function priceLevel(state: string, line: RppLine): number {
@@ -64,7 +74,7 @@ export function annualSpending(o: SpendingOpts) {
   let total = 0;
   for (const [cat, v] of Object.entries(base)) {
     const line = map[cat];
-    let x = Math.max(v, 0) * (line ? priceLevel(o.state, line) : 1);
+    let x = Math.max(v, 0) * (cat === "healthInsurance" ? premiumLevel(o.state) : line ? priceLevel(o.state, line) : 1);
     if (DISCRETIONARY.includes(cat)) x *= mult;
     byCategory[cat] = Math.round(x);
     total += byCategory[cat];

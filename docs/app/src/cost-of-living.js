@@ -1,9 +1,11 @@
 import rppJson from "../data/rpp-2025.json" with { type: "json" };
 import baselineJson from "../data/spending-baseline-2025.json" with { type: "json" };
+import premiumJson from "../data/health-premiums-2025.json" with { type: "json" };
 import { computeTax, grossNeededForNet } from "./tax.js";
 import { stateCodes } from "./state-tax.js";
 export const rppData = rppJson;
 export const baselineData = baselineJson;
+export const premiumData = premiumJson;
 /**
  * MODEL ASSUMPTION (not data): which BEA price line adjusts each spending category.
  * Shelter follows the housing-rent index, utilities follow the utilities index, goods-heavy categories follow goods,
@@ -12,7 +14,7 @@ export const baselineData = baselineJson;
 export const RPP_LINE_FOR = {
     shelter: "housing", utilities: "utilities",
     food: "goods", apparel: "goods", personalCare: "goods", householdOther: "goods",
-    householdOperations: "otherServices", healthcare: "otherServices", entertainment: "otherServices", education: "otherServices",
+    householdOperations: "otherServices", healthcareOther: "otherServices", healthInsurance: null, entertainment: "otherServices", education: "otherServices",
     transportation: "allItems", other: "allItems", cashContributions: null,
 };
 /**
@@ -21,6 +23,13 @@ export const RPP_LINE_FOR = {
  */
 export const COMFORT_MULTIPLIER = { frugal: 0.75, comfortable: 1, generous: 1.25 };
 export const DISCRETIONARY = ["entertainment", "apparel", "personalCare", "other", "cashContributions"];
+/** State employee share of family health premiums relative to the U.S. (applies to the health-insurance category). */
+export function premiumLevel(state) {
+    const s = premiumData.states[state.toUpperCase()];
+    if (!s)
+        throw new Error(`Unknown state code: ${state}`);
+    return s.employee / premiumData.us.employee;
+}
 /** Price level of a state relative to the U.S. for one BEA line (1.00 = national average). */
 export function priceLevel(state, line) {
     const s = rppData.states[state.toUpperCase()];
@@ -48,7 +57,7 @@ export function annualSpending(o) {
     let total = 0;
     for (const [cat, v] of Object.entries(base)) {
         const line = map[cat];
-        let x = Math.max(v, 0) * (line ? priceLevel(o.state, line) : 1);
+        let x = Math.max(v, 0) * (cat === "healthInsurance" ? premiumLevel(o.state) : line ? priceLevel(o.state, line) : 1);
         if (DISCRETIONARY.includes(cat))
             x *= mult;
         byCategory[cat] = Math.round(x);

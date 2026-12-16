@@ -3,7 +3,7 @@ import { buildDashboard, sourcesAndAssumptions, stateCodes, stateTaxData, VA_RAT
 const $ = (id) => document.getElementById(id);
 const usd = (n) => (n < 0 ? "-" : "") + "$" + Math.abs(Math.round(n)).toLocaleString("en-US");
 const LABELS = { food: "Food", shelter: "Housing (rent or mortgage, property tax)", utilities: "Utilities", householdOperations: "Child care and home services",
-  householdOther: "Household supplies and furnishings", apparel: "Clothing", transportation: "Transportation", healthcare: "Health care",
+  householdOther: "Household supplies and furnishings", apparel: "Clothing", transportation: "Transportation", healthInsurance: "Health insurance premiums", healthcareOther: "Doctor visits, medicine and other health costs",
   entertainment: "Entertainment", personalCare: "Personal care", education: "Education", cashContributions: "Giving", other: "Everything else" };
 
 // Controls

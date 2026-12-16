@@ -1,0 +1,272 @@
+{
+ "tableYear": "2025",
+ "retrievedOn": "2026-12-16",
+ "source": {
+  "name": "KFF State Health Facts: Average Annual Family Premium per Enrolled Employee for Employer-Based Health Insurance",
+  "url": "https://www.kff.org/private-insurance/state-indicator/family-coverage/"
+ },
+ "sourceStatus": "Read from the KFF page; the page text does not name the underlying survey (KFF builds this table from AHRQ MEPS-IC). Verify against MEPS-IC before launch.",
+ "note": "Employee share of the annual family premium for employer-sponsored coverage. Self-employed or marketplace households will differ.",
+ "us": {
+  "employee": 7314,
+  "employer": 18967,
+  "total": 26281
+ },
+ "states": {
+  "AL": {
+   "employee": 7540,
+   "employer": 16014,
+   "total": 23554
+  },
+  "AK": {
+   "employee": 6171,
+   "employer": 23961,
+   "total": 30132
+  },
+  "AZ": {
+   "employee": 8493,
+   "employer": 14650,
+   "total": 23143
+  },
+  "AR": {
+   "employee": 7824,
+   "employer": 15132,
+   "total": 22956
+  },
+  "CA": {
+   "employee": 7847,
+   "employer": 19210,
+   "total": 27057
+  },
+  "CO": {
+   "employee": 6733,
+   "employer": 18322,
+   "total": 25055
+  },
+  "CT": {
+   "employee": 4979,
+   "employer": 23721,
+   "total": 28700
+  },
+  "DE": {
+   "employee": 6993,
+   "employer": 18607,
+   "total": 25600
+  },
+  "DC": {
+   "employee": 8028,
+   "employer": 21343,
+   "total": 29371
+  },
+  "FL": {
+   "employee": 7976,
+   "employer": 17420,
+   "total": 25396
+  },
+  "GA": {
+   "employee": 7224,
+   "employer": 19215,
+   "total": 26439
+  },
+  "HI": {
+   "employee": 5531,
+   "employer": 18072,
+   "total": 23603
+  },
+  "ID": {
+   "employee": 6439,
+   "employer": 19518,
+   "total": 25957
+  },
+  "IL": {
+   "employee": 7838,
+   "employer": 20410,
+   "total": 28248
+  },
+  "IN": {
+   "employee": 6650,
+   "employer": 16847,
+   "total": 23497
+  },
+  "IA": {
+   "employee": 7533,
+   "employer": 17648,
+   "total": 25181
+  },
+  "KS": {
+   "employee": 8222,
+   "employer": 17271,
+   "total": 25493
+  },
+  "KY": {
+   "employee": 5982,
+   "employer": 18538,
+   "total": 24520
+  },
+  "LA": {
+   "employee": 7808,
+   "employer": 17839,
+   "total": 25647
+  },
+  "ME": {
+   "employee": 7079,
+   "employer": 19027,
+   "total": 26106
+  },
+  "MD": {
+   "employee": 6502,
+   "employer": 18215,
+   "total": 24717
+  },
+  "MA": {
+   "employee": 7501,
+   "employer": 22118,
+   "total": 29619
+  },
+  "MI": {
+   "employee": 6437,
+   "employer": 17363,
+   "total": 23800
+  },
+  "MN": {
+   "employee": 7013,
+   "employer": 18934,
+   "total": 25947
+  },
+  "MS": {
+   "employee": 6228,
+   "employer": 15704,
+   "total": 21932
+  },
+  "MO": {
+   "employee": 6797,
+   "employer": 18723,
+   "total": 25520
+  },
+  "MT": {
+   "employee": 4967,
+   "employer": 17022,
+   "total": 21989
+  },
+  "NE": {
+   "employee": 6369,
+   "employer": 20461,
+   "total": 26830
+  },
+  "NV": {
+   "employee": 7902,
+   "employer": 15173,
+   "total": 23075
+  },
+  "NH": {
+   "employee": 7434,
+   "employer": 20727,
+   "total": 28161
+  },
+  "NJ": {
+   "employee": 7053,
+   "employer": 22613,
+   "total": 29666
+  },
+  "NM": {
+   "employee": 6761,
+   "employer": 19721,
+   "total": 26482
+  },
+  "NY": {
+   "employee": 7075,
+   "employer": 22677,
+   "total": 29752
+  },
+  "NC": {
+   "employee": 8073,
+   "employer": 17238,
+   "total": 25311
+  },
+  "ND": {
+   "employee": 5586,
+   "employer": 19317,
+   "total": 24903
+  },
+  "OH": {
+   "employee": 6453,
+   "employer": 18208,
+   "total": 24661
+  },
+  "OK": {
+   "employee": 6955,
+   "employer": 17528,
+   "total": 24483
+  },
+  "OR": {
+   "employee": 9374,
+   "employer": 17808,
+   "total": 27182
+  },
+  "PA": {
+   "employee": 6720,
+   "employer": 19903,
+   "total": 26623
+  },
+  "RI": {
+   "employee": 7028,
+   "employer": 20333,
+   "total": 27361
+  },
+  "SC": {
+   "employee": 8269,
+   "employer": 16777,
+   "total": 25046
+  },
+  "SD": {
+   "employee": 6892,
+   "employer": 19218,
+   "total": 26110
+  },
+  "TN": {
+   "employee": 5972,
+   "employer": 19151,
+   "total": 25123
+  },
+  "TX": {
+   "employee": 7913,
+   "employer": 17140,
+   "total": 25053
+  },
+  "UT": {
+   "employee": 5567,
+   "employer": 19555,
+   "total": 25122
+  },
+  "VT": {
+   "employee": 7870,
+   "employer": 17580,
+   "total": 25450
+  },
+  "VA": {
+   "employee": 8692,
+   "employer": 18565,
+   "total": 27257
+  },
+  "WA": {
+   "employee": 8222,
+   "employer": 19396,
+   "total": 27618
+  },
+  "WV": {
+   "employee": 5129,
+   "employer": 20965,
+   "total": 26094
+  },
+  "WI": {
+   "employee": 6148,
+   "employer": 21161,
+   "total": 27309
+  },
+  "WY": {
+   "employee": 6830,
+   "employer": 20254,
+   "total": 27084
+  }
+ }
+}
