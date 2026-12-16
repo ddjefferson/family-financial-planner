@@ -1,0 +1,376 @@
+{
+    "referencePeriod": "2025",
+    "releaseDate": "2026-12-10",
+    "retrievedOn": "2026-12-16",
+    "source": {
+        "name": "BEA Regional Price Parities by state, table SARPP (downloaded ZIP)",
+        "url": "https://apps.bea.gov/regional/downloadzip.htm"
+    },
+    "note": "Index, U.S. = 100. The U.S. row is not exactly 100 for sub-lines (housing, utilities), so the engine divides each state by the U.S. value for the same line.",
+    "us": {
+        "allItems": 100.0,
+        "goods": 99.579,
+        "housing": 100.457,
+        "utilities": 98.712,
+        "otherServices": 100.177
+    },
+    "states": {
+        "AL": {
+            "allItems": 89.875,
+            "goods": 95.991,
+            "housing": 61.889,
+            "utilities": 89.684,
+            "otherServices": 99.173
+        },
+        "AK": {
+            "allItems": 104.044,
+            "goods": 111.862,
+            "housing": 94.272,
+            "utilities": 114.594,
+            "otherServices": 102.655
+        },
+        "AZ": {
+            "allItems": 101.328,
+            "goods": 95.672,
+            "housing": 106.739,
+            "utilities": 88.482,
+            "otherServices": 104.328
+        },
+        "AR": {
+            "allItems": 86.075,
+            "goods": 91.77,
+            "housing": 58.213,
+            "utilities": 78.281,
+            "otherServices": 94.739
+        },
+        "CA": {
+            "allItems": 111.341,
+            "goods": 104.619,
+            "housing": 153.761,
+            "utilities": 158.557,
+            "otherServices": 104.445
+        },
+        "CO": {
+            "allItems": 103.554,
+            "goods": 100.787,
+            "housing": 127.38,
+            "utilities": 80.511,
+            "otherServices": 99.368
+        },
+        "CT": {
+            "allItems": 104.062,
+            "goods": 100.401,
+            "housing": 117.515,
+            "utilities": 141.105,
+            "otherServices": 101.382
+        },
+        "DE": {
+            "allItems": 98.269,
+            "goods": 96.617,
+            "housing": 101.945,
+            "utilities": 102.891,
+            "otherServices": 97.898
+        },
+        "DC": {
+            "allItems": 108.621,
+            "goods": 106.909,
+            "housing": 155.695,
+            "utilities": 131.271,
+            "otherServices": 100.631
+        },
+        "FL": {
+            "allItems": 102.074,
+            "goods": 97.736,
+            "housing": 122.0,
+            "utilities": 89.934,
+            "otherServices": 98.804
+        },
+        "GA": {
+            "allItems": 95.414,
+            "goods": 96.478,
+            "housing": 88.871,
+            "utilities": 91.037,
+            "otherServices": 97.35
+        },
+        "HI": {
+            "allItems": 109.812,
+            "goods": 113.685,
+            "housing": 124.976,
+            "utilities": 170.649,
+            "otherServices": 102.359
+        },
+        "ID": {
+            "allItems": 97.433,
+            "goods": 99.405,
+            "housing": 90.431,
+            "utilities": 66.143,
+            "otherServices": 101.562
+        },
+        "IL": {
+            "allItems": 99.726,
+            "goods": 104.672,
+            "housing": 93.861,
+            "utilities": 84.165,
+            "otherServices": 99.454
+        },
+        "IN": {
+            "allItems": 92.487,
+            "goods": 96.241,
+            "housing": 74.171,
+            "utilities": 85.834,
+            "otherServices": 96.894
+        },
+        "IA": {
+            "allItems": 89.613,
+            "goods": 93.345,
+            "housing": 65.491,
+            "utilities": 81.199,
+            "otherServices": 96.856
+        },
+        "KS": {
+            "allItems": 91.446,
+            "goods": 93.635,
+            "housing": 71.327,
+            "utilities": 89.188,
+            "otherServices": 97.383
+        },
+        "KY": {
+            "allItems": 90.787,
+            "goods": 96.02,
+            "housing": 64.471,
+            "utilities": 77.866,
+            "otherServices": 98.364
+        },
+        "LA": {
+            "allItems": 87.763,
+            "goods": 92.326,
+            "housing": 63.302,
+            "utilities": 74.837,
+            "otherServices": 95.01
+        },
+        "ME": {
+            "allItems": 97.113,
+            "goods": 98.863,
+            "housing": 78.517,
+            "utilities": 143.781,
+            "otherServices": 101.673
+        },
+        "MD": {
+            "allItems": 103.986,
+            "goods": 102.624,
+            "housing": 120.816,
+            "utilities": 114.314,
+            "otherServices": 99.51
+        },
+        "MA": {
+            "allItems": 106.732,
+            "goods": 101.684,
+            "housing": 128.033,
+            "utilities": 157.339,
+            "otherServices": 103.025
+        },
+        "MI": {
+            "allItems": 95.062,
+            "goods": 96.367,
+            "housing": 82.316,
+            "utilities": 98.785,
+            "otherServices": 98.513
+        },
+        "MN": {
+            "allItems": 99.611,
+            "goods": 103.618,
+            "housing": 91.83,
+            "utilities": 85.576,
+            "otherServices": 100.496
+        },
+        "MS": {
+            "allItems": 88.0,
+            "goods": 95.954,
+            "housing": 56.861,
+            "utilities": 82.585,
+            "otherServices": 98.891
+        },
+        "MO": {
+            "allItems": 91.116,
+            "goods": 96.783,
+            "housing": 69.794,
+            "utilities": 77.324,
+            "otherServices": 95.839
+        },
+        "MT": {
+            "allItems": 96.811,
+            "goods": 98.587,
+            "housing": 85.086,
+            "utilities": 70.058,
+            "otherServices": 101.677
+        },
+        "NE": {
+            "allItems": 92.196,
+            "goods": 94.041,
+            "housing": 75.623,
+            "utilities": 76.0,
+            "otherServices": 97.213
+        },
+        "NV": {
+            "allItems": 101.482,
+            "goods": 98.202,
+            "housing": 114.166,
+            "utilities": 77.186,
+            "otherServices": 101.459
+        },
+        "NH": {
+            "allItems": 104.388,
+            "goods": 100.665,
+            "housing": 114.951,
+            "utilities": 131.113,
+            "otherServices": 102.92
+        },
+        "NJ": {
+            "allItems": 109.91,
+            "goods": 108.463,
+            "housing": 134.301,
+            "utilities": 117.818,
+            "otherServices": 104.578
+        },
+        "NM": {
+            "allItems": 93.618,
+            "goods": 97.486,
+            "housing": 73.919,
+            "utilities": 76.058,
+            "otherServices": 100.818
+        },
+        "NY": {
+            "allItems": 108.843,
+            "goods": 108.142,
+            "housing": 121.834,
+            "utilities": 133.946,
+            "otherServices": 105.306
+        },
+        "NC": {
+            "allItems": 92.248,
+            "goods": 94.84,
+            "housing": 81.477,
+            "utilities": 87.839,
+            "otherServices": 94.914
+        },
+        "ND": {
+            "allItems": 91.278,
+            "goods": 95.146,
+            "housing": 71.353,
+            "utilities": 73.1,
+            "otherServices": 96.349
+        },
+        "OH": {
+            "allItems": 92.082,
+            "goods": 95.108,
+            "housing": 73.071,
+            "utilities": 92.599,
+            "otherServices": 96.684
+        },
+        "OK": {
+            "allItems": 87.234,
+            "goods": 91.807,
+            "housing": 62.737,
+            "utilities": 77.701,
+            "otherServices": 94.855
+        },
+        "OR": {
+            "allItems": 105.292,
+            "goods": 105.966,
+            "housing": 108.698,
+            "utilities": 102.912,
+            "otherServices": 103.869
+        },
+        "PA": {
+            "allItems": 97.714,
+            "goods": 100.656,
+            "housing": 85.246,
+            "utilities": 110.072,
+            "otherServices": 99.3
+        },
+        "RI": {
+            "allItems": 101.965,
+            "goods": 100.16,
+            "housing": 104.796,
+            "utilities": 142.196,
+            "otherServices": 100.777
+        },
+        "SC": {
+            "allItems": 91.97,
+            "goods": 94.403,
+            "housing": 80.927,
+            "utilities": 90.84,
+            "otherServices": 95.346
+        },
+        "SD": {
+            "allItems": 91.047,
+            "goods": 94.067,
+            "housing": 68.114,
+            "utilities": 78.296,
+            "otherServices": 97.676
+        },
+        "TN": {
+            "allItems": 93.134,
+            "goods": 95.742,
+            "housing": 79.129,
+            "utilities": 75.994,
+            "otherServices": 98.075
+        },
+        "TX": {
+            "allItems": 96.748,
+            "goods": 96.197,
+            "housing": 96.836,
+            "utilities": 89.626,
+            "otherServices": 97.539
+        },
+        "UT": {
+            "allItems": 101.746,
+            "goods": 101.335,
+            "housing": 107.759,
+            "utilities": 72.293,
+            "otherServices": 101.929
+        },
+        "VT": {
+            "allItems": 97.998,
+            "goods": 98.659,
+            "housing": 87.074,
+            "utilities": 123.206,
+            "otherServices": 100.391
+        },
+        "VA": {
+            "allItems": 99.307,
+            "goods": 99.319,
+            "housing": 106.571,
+            "utilities": 95.894,
+            "otherServices": 97.256
+        },
+        "WA": {
+            "allItems": 108.423,
+            "goods": 106.279,
+            "housing": 125.524,
+            "utilities": 95.383,
+            "otherServices": 105.323
+        },
+        "WV": {
+            "allItems": 87.371,
+            "goods": 94.786,
+            "housing": 54.408,
+            "utilities": 90.623,
+            "otherServices": 95.712
+        },
+        "WI": {
+            "allItems": 93.525,
+            "goods": 96.003,
+            "housing": 79.384,
+            "utilities": 90.596,
+            "otherServices": 97.057
+        },
+        "WY": {
+            "allItems": 93.812,
+            "goods": 97.109,
+            "housing": 71.346,
+            "utilities": 75.923,
+            "otherServices": 102.845
+        }
+    }
+}

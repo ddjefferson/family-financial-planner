@@ -1,0 +1,15 @@
+{
+    "retrievedOn": "2026-12-16",
+    "occupations": {
+        "29-1161": {
+            "title": "Nurse Midwives (Certified Nurse-Midwife)",
+            "national": {
+                "referencePeriod": "May 2024",
+                "annual": { "p10": 74670, "p25": 104260, "median": 128790, "p75": 146520, "p90": 177040 },
+                "source": { "name": "O*NET OnLine national wages for 29-1161.00 (BLS OEWS 2024 wage data)", "url": "https://www.onetonline.org/link/localwages/29-1161.00" }
+            },
+            "byState": {},
+            "status": "National figures only. May 2025 OEWS is released but its CNM table could not be retrieved in this session, and state-level wages are not yet sourced. Download BLS OEWS state tables to fill byState."
+        }
+    }
+}

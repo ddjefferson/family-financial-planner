@@ -1,0 +1,10 @@
+{
+    "retrievedOn": "2026-12-16",
+    "pmms": {
+        "asOf": "2026-12-10",
+        "fixed30": 0.0723,
+        "fixed15": 0.0651,
+        "source": { "name": "Freddie Mac Primary Mortgage Market Survey", "url": "https://www.freddiemac.com/pmms" },
+        "note": "Weekly national average, no points. Users can override. A live fetch can replace this file later."
+    }
+}

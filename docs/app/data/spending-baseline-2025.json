@@ -1,0 +1,104 @@
+{
+    "referencePeriod": "2025",
+    "retrievedOn": "2026-12-16",
+    "source": {
+        "name": "BLS Consumer Expenditure Surveys, Table 1502 Composition of consumer unit, 2025 (xlsx)",
+        "url": "https://www.bls.gov/cex/tables/calendar-year/mean-item-share-average-standard-error/cu-composition-2025.xlsx"
+    },
+    "caveats": [
+        "Averages of different household types, not a controlled comparison: married couples without children skew older (more owned-outright homes, higher health spending).",
+        "2025 CE data were affected by the 2025 federal government shutdown; see https://www.bls.gov/cex/2025-federal-government-shutdown-impact-ce.htm",
+        "Excludes 'Personal insurance and pensions' (Social Security and retirement contributions); the tax engine and savings rate cover those.",
+        "Household operations includes paid child care and babysitting."
+    ],
+    "averageChildrenUnder18": {
+        "oldestUnder6": 1.5,
+        "oldest6to17": 2.2
+    },
+    "annualSpendingByCategory": {
+        "food": {
+            "coupleOnly": 11599.0,
+            "withChildrenTotal": 16147.0,
+            "oldestUnder6": 13029.0,
+            "oldest6to17": 17183.0
+        },
+        "shelter": {
+            "coupleOnly": 18697.0,
+            "withChildrenTotal": 22159.0,
+            "oldestUnder6": 24984.0,
+            "oldest6to17": 22843.0
+        },
+        "utilities": {
+            "coupleOnly": 5557.0,
+            "withChildrenTotal": 6361.0,
+            "oldestUnder6": 5201.0,
+            "oldest6to17": 6228.0
+        },
+        "householdOperations": {
+            "coupleOnly": 2044.0,
+            "withChildrenTotal": 3463.0,
+            "oldestUnder6": 8743.0,
+            "oldest6to17": 3099.0
+        },
+        "householdOther": {
+            "coupleOnly": 4038.0,
+            "withChildrenTotal": 4542.0,
+            "oldestUnder6": 3938.0,
+            "oldest6to17": 5004.0
+        },
+        "apparel": {
+            "coupleOnly": 1999.0,
+            "withChildrenTotal": 3293.0,
+            "oldestUnder6": 3044.0,
+            "oldest6to17": 3545.0
+        },
+        "transportation": {
+            "coupleOnly": 15748.0,
+            "withChildrenTotal": 19879.0,
+            "oldestUnder6": 16726.0,
+            "oldest6to17": 19807.0
+        },
+        "healthcare": {
+            "coupleOnly": 9464.0,
+            "withChildrenTotal": 8210.0,
+            "oldestUnder6": 7972.0,
+            "oldest6to17": 8098.0
+        },
+        "entertainment": {
+            "coupleOnly": 5102.0,
+            "withChildrenTotal": 6994.0,
+            "oldestUnder6": 4111.0,
+            "oldest6to17": 9457.0
+        },
+        "personalCare": {
+            "coupleOnly": 1195.0,
+            "withChildrenTotal": 1406.0,
+            "oldestUnder6": 1323.0,
+            "oldest6to17": 1470.0
+        },
+        "education": {
+            "coupleOnly": 1029.0,
+            "withChildrenTotal": 3584.0,
+            "oldestUnder6": 695.0,
+            "oldest6to17": 3684.0
+        },
+        "cashContributions": {
+            "coupleOnly": 3614.0,
+            "withChildrenTotal": 2302.0,
+            "oldestUnder6": 1822.0,
+            "oldest6to17": 2207.0
+        },
+        "other": {
+            "coupleOnly": 2850.0,
+            "withChildrenTotal": 3098.0,
+            "oldestUnder6": 2551.0,
+            "oldest6to17": 3170.0
+        }
+    },
+    "totalExcludingInsuranceAndPensions": {
+        "coupleOnly": 82937.0,
+        "withChildrenTotal": 101437.0,
+        "oldestUnder6": 94138.0,
+        "oldest6to17": 105795.0
+    }
+}

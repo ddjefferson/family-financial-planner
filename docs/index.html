@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Family Financial Planner: how much do we need to make?</title>
+<meta name="description" content="Plan your family's financial future. See the income a couple needs to live comfortably with children in any US state.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#results">Skip to results</a>
+<header class="top">
+  <h1>Family Financial Planner</h1>
+  <p class="lead">Tell us a little about your family. See what it takes to live comfortably, in any state, as your family grows.</p>
+</header>
+
+<main class="layout">
+  <form id="inputs" class="card" aria-label="Your family details" autocomplete="off">
+    <h2>Your family</h2>
+
+    <label for="state">Where would you live?</label>
+    <select id="state"></select>
+
+    <label for="under6">Children under 6 <output id="under6-out">1</output></label>
+    <input id="under6" type="range" min="0" max="4" step="1" value="1">
+
+    <label for="school">Children 6 to 17 <output id="school-out">0</output></label>
+    <input id="school" type="range" min="0" max="4" step="1" value="0">
+
+    <fieldset>
+      <legend>How comfortable a life?</legend>
+      <label class="radio"><input type="radio" name="comfort" value="frugal"> Frugal</label>
+      <label class="radio"><input type="radio" name="comfort" value="comfortable" checked> Comfortable</label>
+      <label class="radio"><input type="radio" name="comfort" value="generous"> Generous</label>
+      <p class="hint">"Comfortable" is the average spending of US married couples, adjusted for local prices.</p>
+    </fieldset>
+
+    <label for="savings">Share of take-home you want to save <output id="savings-out">10%</output></label>
+    <input id="savings" type="range" min="0" max="30" step="1" value="10">
+
+    <h2>Income</h2>
+    <label for="wages1">Spouse 1 yearly pay before taxes</label>
+    <input id="wages1" type="number" inputmode="numeric" min="0" step="1000" value="60000">
+
+    <label class="check"><input id="cnm" type="checkbox" checked> Spouse 2 is a certified nurse-midwife (use median pay)</label>
+    <label for="wages2">Spouse 2 yearly pay before taxes</label>
+    <input id="wages2" type="number" inputmode="numeric" min="0" step="1000" value="0" disabled>
+
+    <label for="va">Spouse 1 VA disability rating <span class="hint">(tax-free)</span></label>
+    <select id="va"></select>
+  </form>
+
+  <section id="results" class="results" aria-live="polite" tabindex="-1">
+    <div class="card headline">
+      <p class="small">To live <span id="comfort-word">comfortably</span> in <strong id="state-name"></strong>, your family needs about</p>
+      <p class="big"><span id="need"></span><span class="per"> a year</span></p>
+      <p class="small">in combined pay before taxes. Take-home needed: <strong id="net"></strong>, including savings.</p>
+      <p id="status" class="status"></p>
+    </div>
+
+    <div class="card">
+      <h2>Where the money goes</h2>
+      <ul id="bars" class="bars"></ul>
+    </div>
+
+    <div class="card">
+      <h2>What changes if...</h2>
+      <p id="addchild"></p>
+      <p id="rank"></p>
+    </div>
+
+    <div class="card two">
+      <div><h2>Lowest cost states</h2><ol id="cheap"></ol></div>
+      <div><h2>Highest cost states</h2><ol id="costly"></ol></div>
+    </div>
+
+    <details class="card">
+      <summary>Sources and assumptions</summary>
+      <ul id="sources"></ul>
+      <h3>Assumptions and limits</h3>
+      <ul id="assumptions"></ul>
+    </details>
+
+    <p id="disclaimer" class="disclaimer"></p>
+  </section>
+</main>
+
+<footer class="foot"><p>Runs entirely in your browser. Nothing you enter is sent anywhere.</p></footer>
+<script type="module" src="app.js"></script>
+</body>
+</html>

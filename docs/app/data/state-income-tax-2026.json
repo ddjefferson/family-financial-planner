@@ -1,0 +1,1050 @@
+{
+    "taxYear": 2026,
+    "filingStatus": "marriedFilingJointly",
+    "retrievedOn": "2026-12-16",
+    "sources": [
+        {
+            "name": "Tax Foundation: 2026 State Individual Income Tax Rates and Brackets (as of Jan 1, 2026)",
+            "url": "https://taxfoundation.org/data/all/state/state-income-tax-rates-2026/"
+        }
+    ],
+    "sourceStatus": "secondary source; verify each state against its revenue agency before launch",
+    "simplifications": [
+        "no dependent exemptions or credits",
+        "no deduction of federal tax where a state allows it",
+        "no local income taxes (cities, counties)",
+        "no income-based phase-outs of exemptions or credits",
+        "state treatment of retirement, military or VA income not modeled (VA disability compensation is not taxed)"
+    ],
+    "states": {
+        "AL": {
+            "name": "Alabama",
+            "brackets": [
+                {
+                    "rate": 0.02,
+                    "from": 0
+                },
+                {
+                    "rate": 0.04,
+                    "from": 1000
+                },
+                {
+                    "rate": 0.05,
+                    "from": 6000
+                }
+            ],
+            "standardDeduction": 8500,
+            "personalExemption": 3000,
+            "credit": 0
+        },
+        "AK": {
+            "name": "Alaska",
+            "brackets": [],
+            "standardDeduction": 0,
+            "personalExemption": 0,
+            "credit": 0
+        },
+        "AZ": {
+            "name": "Arizona",
+            "brackets": [
+                {
+                    "rate": 0.025,
+                    "from": 0
+                }
+            ],
+            "standardDeduction": 16700,
+            "personalExemption": 0,
+            "credit": 0
+        },
+        "AR": {
+            "name": "Arkansas",
+            "brackets": [
+                {
+                    "rate": 0.02,
+                    "from": 0
+                },
+                {
+                    "rate": 0.039,
+                    "from": 4600
+                }
+            ],
+            "standardDeduction": 4940,
+            "personalExemption": 0,
+            "credit": 58
+        },
+        "CA": {
+            "name": "California",
+            "brackets": [
+                {
+                    "rate": 0.01,
+                    "from": 0
+                },
+                {
+                    "rate": 0.02,
+                    "from": 22158
+                },
+                {
+                    "rate": 0.04,
+                    "from": 52528
+                },
+                {
+                    "rate": 0.06,
+                    "from": 82904
+                },
+                {
+                    "rate": 0.08,
+                    "from": 115084
+                },
+                {
+                    "rate": 0.093,
+                    "from": 145448
+                },
+                {
+                    "rate": 0.103,
+                    "from": 742958
+                },
+                {
+                    "rate": 0.113,
+                    "from": 891542
+                },
+                {
+                    "rate": 0.123,
+                    "from": 1000000
+                },
+                {
+                    "rate": 0.133,
+                    "from": 1485906
+                }
+            ],
+            "standardDeduction": 11080,
+            "personalExemption": 0,
+            "credit": 306
+        },
+        "CO": {
+            "name": "Colorado",
+            "brackets": [
+                {
+                    "rate": 0.044,
+                    "from": 0
+                }
+            ],
+            "standardDeduction": 32200,
+            "personalExemption": 0,
+            "credit": 0
+        },
+        "CT": {
+            "name": "Connecticut",
+            "brackets": [
+                {
+                    "rate": 0.02,
+                    "from": 0
+                },
+                {
+                    "rate": 0.045,
+                    "from": 20000
+                },
+                {
+                    "rate": 0.055,
+                    "from": 100000
+                },
+                {
+                    "rate": 0.06,
+                    "from": 200000
+                },
+                {
+                    "rate": 0.065,
+                    "from": 400000
+                },
+                {
+                    "rate": 0.069,
+                    "from": 500000
+                },
+                {
+                    "rate": 0.0699,
+                    "from": 1000000
+                }
+            ],
+            "standardDeduction": 0,
+            "personalExemption": 24000,
+            "credit": 0
+        },
+        "DE": {
+            "name": "Delaware",
+            "brackets": [
+                {
+                    "rate": 0,
+                    "from": 0
+                },
+                {
+                    "rate": 0.022,
+                    "from": 2000
+                },
+                {
+                    "rate": 0.039,
+                    "from": 5000
+                },
+                {
+                    "rate": 0.048,
+                    "from": 10000
+                },
+                {
+                    "rate": 0.052,
+                    "from": 20000
+                },
+                {
+                    "rate": 0.0555,
+                    "from": 25000
+                },
+                {
+                    "rate": 0.066,
+                    "from": 60000
+                }
+            ],
+            "standardDeduction": 6500,
+            "personalExemption": 0,
+            "credit": 220
+        },
+        "FL": {
+            "name": "Florida",
+            "brackets": [],
+            "standardDeduction": 0,
+            "personalExemption": 0,
+            "credit": 0
+        },
+        "GA": {
+            "name": "Georgia",
+            "brackets": [
+                {
+                    "rate": 0.0519,
+                    "from": 0
+                }
+            ],
+            "standardDeduction": 24000,
+            "personalExemption": 0,
+            "credit": 0
+        },
+        "HI": {
+            "name": "Hawaii",
+            "brackets": [
+                {
+                    "rate": 0.014,
+                    "from": 0
+                },
+                {
+                    "rate": 0.032,
+                    "from": 19200
+                },
+                {
+                    "rate": 0.055,
+                    "from": 28800
+                },
+                {
+                    "rate": 0.064,
+                    "from": 38400
+                },
+                {
+                    "rate": 0.068,
+                    "from": 48000
+                },
+                {
+                    "rate": 0.072,
+                    "from": 72000
+                },
+                {
+                    "rate": 0.076,
+                    "from": 96000
+                },
+                {
+                    "rate": 0.079,
+                    "from": 250000
+                },
+                {
+                    "rate": 0.0825,
+                    "from": 350000
+                },
+                {
+                    "rate": 0.09,
+                    "from": 450000
+                },
+                {
+                    "rate": 0.1,
+                    "from": 550000
+                },
+                {
+                    "rate": 0.11,
+                    "from": 650000
+                }
+            ],
+            "standardDeduction": 8800,
+            "personalExemption": 2288,
+            "credit": 0
+        },
+        "ID": {
+            "name": "Idaho",
+            "brackets": [
+                {
+                    "rate": 0,
+                    "from": 0
+                },
+                {
+                    "rate": 0.053,
+                    "from": 9622
+                }
+            ],
+            "standardDeduction": 32200,
+            "personalExemption": 0,
+            "credit": 0
+        },
+        "IL": {
+            "name": "Illinois",
+            "brackets": [
+                {
+                    "rate": 0.0495,
+                    "from": 0
+                }
+            ],
+            "standardDeduction": 0,
+            "personalExemption": 5850,
+            "credit": 0
+        },
+        "IN": {
+            "name": "Indiana",
+            "brackets": [
+                {
+                    "rate": 0.0295,
+                    "from": 0
+                }
+            ],
+            "standardDeduction": 0,
+            "personalExemption": 2000,
+            "credit": 0
+        },
+        "IA": {
+            "name": "Iowa",
+            "brackets": [
+                {
+                    "rate": 0.038,
+                    "from": 0
+                }
+            ],
+            "standardDeduction": 32200,
+            "personalExemption": 0,
+            "credit": 80
+        },
+        "KS": {
+            "name": "Kansas",
+            "brackets": [
+                {
+                    "rate": 0.052,
+                    "from": 0
+                },
+                {
+                    "rate": 0.0558,
+                    "from": 46000
+                }
+            ],
+            "standardDeduction": 8240,
+            "personalExemption": 18320,
+            "credit": 0
+        },
+        "KY": {
+            "name": "Kentucky",
+            "brackets": [
+                {
+                    "rate": 0.035,
+                    "from": 0
+                }
+            ],
+            "standardDeduction": 3360,
+            "personalExemption": 0,
+            "credit": 0
+        },
+        "LA": {
+            "name": "Louisiana",
+            "brackets": [
+                {
+                    "rate": 0.03,
+                    "from": 0
+                }
+            ],
+            "standardDeduction": 25750,
+            "personalExemption": 0,
+            "credit": 0
+        },
+        "ME": {
+            "name": "Maine",
+            "brackets": [
+                {
+                    "rate": 0.058,
+                    "from": 0
+                },
+                {
+                    "rate": 0.0675,
+                    "from": 54849
+                },
+                {
+                    "rate": 0.0715,
+                    "from": 129749
+                }
+            ],
+            "standardDeduction": 16700,
+            "personalExemption": 10600,
+            "credit": 0
+        },
+        "MD": {
+            "name": "Maryland",
+            "brackets": [
+                {
+                    "rate": 0.02,
+                    "from": 0
+                },
+                {
+                    "rate": 0.03,
+                    "from": 1000
+                },
+                {
+                    "rate": 0.04,
+                    "from": 2000
+                },
+                {
+                    "rate": 0.0475,
+                    "from": 3000
+                },
+                {
+                    "rate": 0.05,
+                    "from": 150000
+                },
+                {
+                    "rate": 0.0525,
+                    "from": 175000
+                },
+                {
+                    "rate": 0.055,
+                    "from": 225000
+                },
+                {
+                    "rate": 0.0575,
+                    "from": 300000
+                },
+                {
+                    "rate": 0.0625,
+                    "from": 600000
+                },
+                {
+                    "rate": 0.065,
+                    "from": 1200000
+                }
+            ],
+            "standardDeduction": 6700,
+            "personalExemption": 6400,
+            "credit": 0
+        },
+        "MA": {
+            "name": "Massachusetts",
+            "brackets": [
+                {
+                    "rate": 0.05,
+                    "from": 0
+                },
+                {
+                    "rate": 0.09,
+                    "from": 1083150
+                }
+            ],
+            "standardDeduction": 0,
+            "personalExemption": 8800,
+            "credit": 0
+        },
+        "MI": {
+            "name": "Michigan",
+            "brackets": [
+                {
+                    "rate": 0.0425,
+                    "from": 0
+                }
+            ],
+            "standardDeduction": 0,
+            "personalExemption": 11800,
+            "credit": 0
+        },
+        "MN": {
+            "name": "Minnesota",
+            "brackets": [
+                {
+                    "rate": 0.0535,
+                    "from": 0
+                },
+                {
+                    "rate": 0.068,
+                    "from": 48700
+                },
+                {
+                    "rate": 0.0785,
+                    "from": 193480
+                },
+                {
+                    "rate": 0.0985,
+                    "from": 337930
+                }
+            ],
+            "standardDeduction": 30600,
+            "personalExemption": 0,
+            "credit": 0
+        },
+        "MS": {
+            "name": "Mississippi",
+            "brackets": [
+                {
+                    "rate": 0,
+                    "from": 0
+                },
+                {
+                    "rate": 0.04,
+                    "from": 10000
+                }
+            ],
+            "standardDeduction": 4600,
+            "personalExemption": 12000,
+            "credit": 0
+        },
+        "MO": {
+            "name": "Missouri",
+            "brackets": [
+                {
+                    "rate": 0,
+                    "from": 0
+                },
+                {
+                    "rate": 0.02,
+                    "from": 1348
+                },
+                {
+                    "rate": 0.025,
+                    "from": 2696
+                },
+                {
+                    "rate": 0.03,
+                    "from": 4044
+                },
+                {
+                    "rate": 0.035,
+                    "from": 5392
+                },
+                {
+                    "rate": 0.04,
+                    "from": 6740
+                },
+                {
+                    "rate": 0.045,
+                    "from": 8088
+                },
+                {
+                    "rate": 0.047,
+                    "from": 9436
+                }
+            ],
+            "standardDeduction": 32200,
+            "personalExemption": 0,
+            "credit": 0
+        },
+        "MT": {
+            "name": "Montana",
+            "brackets": [
+                {
+                    "rate": 0.047,
+                    "from": 0
+                },
+                {
+                    "rate": 0.0565,
+                    "from": 95000
+                }
+            ],
+            "standardDeduction": 32200,
+            "personalExemption": 0,
+            "credit": 0
+        },
+        "NE": {
+            "name": "Nebraska",
+            "brackets": [
+                {
+                    "rate": 0.0246,
+                    "from": 0
+                },
+                {
+                    "rate": 0.0351,
+                    "from": 8250
+                },
+                {
+                    "rate": 0.0455,
+                    "from": 49530
+                }
+            ],
+            "standardDeduction": 17700,
+            "personalExemption": 0,
+            "credit": 352
+        },
+        "NV": {
+            "name": "Nevada",
+            "brackets": [],
+            "standardDeduction": 0,
+            "personalExemption": 0,
+            "credit": 0
+        },
+        "NH": {
+            "name": "New Hampshire",
+            "brackets": [],
+            "standardDeduction": 0,
+            "personalExemption": 0,
+            "credit": 0
+        },
+        "NJ": {
+            "name": "New Jersey",
+            "brackets": [
+                {
+                    "rate": 0.014,
+                    "from": 0
+                },
+                {
+                    "rate": 0.0175,
+                    "from": 20000
+                },
+                {
+                    "rate": 0.0245,
+                    "from": 50000
+                },
+                {
+                    "rate": 0.035,
+                    "from": 70000
+                },
+                {
+                    "rate": 0.0553,
+                    "from": 80000
+                },
+                {
+                    "rate": 0.0637,
+                    "from": 150000
+                },
+                {
+                    "rate": 0.0897,
+                    "from": 500000
+                },
+                {
+                    "rate": 0.1075,
+                    "from": 1000000
+                }
+            ],
+            "standardDeduction": 0,
+            "personalExemption": 2000,
+            "credit": 0
+        },
+        "NM": {
+            "name": "New Mexico",
+            "brackets": [
+                {
+                    "rate": 0.015,
+                    "from": 0
+                },
+                {
+                    "rate": 0.032,
+                    "from": 8000
+                },
+                {
+                    "rate": 0.043,
+                    "from": 25000
+                },
+                {
+                    "rate": 0.047,
+                    "from": 50000
+                },
+                {
+                    "rate": 0.049,
+                    "from": 100000
+                },
+                {
+                    "rate": 0.059,
+                    "from": 315000
+                }
+            ],
+            "standardDeduction": 32200,
+            "personalExemption": 0,
+            "credit": 0
+        },
+        "NY": {
+            "name": "New York",
+            "brackets": [
+                {
+                    "rate": 0.039,
+                    "from": 0
+                },
+                {
+                    "rate": 0.044,
+                    "from": 17150
+                },
+                {
+                    "rate": 0.0515,
+                    "from": 23600
+                },
+                {
+                    "rate": 0.054,
+                    "from": 27900
+                },
+                {
+                    "rate": 0.059,
+                    "from": 161550
+                },
+                {
+                    "rate": 0.0685,
+                    "from": 323200
+                },
+                {
+                    "rate": 0.0965,
+                    "from": 2155350
+                },
+                {
+                    "rate": 0.103,
+                    "from": 5000000
+                },
+                {
+                    "rate": 0.109,
+                    "from": 25000000
+                }
+            ],
+            "standardDeduction": 16050,
+            "personalExemption": 0,
+            "credit": 0
+        },
+        "NC": {
+            "name": "North Carolina",
+            "brackets": [
+                {
+                    "rate": 0.0399,
+                    "from": 0
+                }
+            ],
+            "standardDeduction": 25500,
+            "personalExemption": 0,
+            "credit": 0
+        },
+        "ND": {
+            "name": "North Dakota",
+            "brackets": [
+                {
+                    "rate": 0,
+                    "from": 0
+                },
+                {
+                    "rate": 0.0195,
+                    "from": 80975
+                },
+                {
+                    "rate": 0.025,
+                    "from": 298075
+                }
+            ],
+            "standardDeduction": 32200,
+            "personalExemption": 0,
+            "credit": 0
+        },
+        "OH": {
+            "name": "Ohio",
+            "brackets": [
+                {
+                    "rate": 0,
+                    "from": 0
+                },
+                {
+                    "rate": 0.0275,
+                    "from": 26050
+                }
+            ],
+            "standardDeduction": 0,
+            "personalExemption": 4800,
+            "credit": 0
+        },
+        "OK": {
+            "name": "Oklahoma",
+            "brackets": [
+                {
+                    "rate": 0,
+                    "from": 0
+                },
+                {
+                    "rate": 0.025,
+                    "from": 7500
+                },
+                {
+                    "rate": 0.035,
+                    "from": 9800
+                },
+                {
+                    "rate": 0.045,
+                    "from": 14400
+                }
+            ],
+            "standardDeduction": 12700,
+            "personalExemption": 2000,
+            "credit": 0
+        },
+        "OR": {
+            "name": "Oregon",
+            "brackets": [
+                {
+                    "rate": 0.0475,
+                    "from": 0
+                },
+                {
+                    "rate": 0.0675,
+                    "from": 9100
+                },
+                {
+                    "rate": 0.0875,
+                    "from": 22800
+                },
+                {
+                    "rate": 0.099,
+                    "from": 250000
+                }
+            ],
+            "standardDeduction": 5820,
+            "personalExemption": 0,
+            "credit": 512
+        },
+        "PA": {
+            "name": "Pennsylvania",
+            "brackets": [
+                {
+                    "rate": 0.0307,
+                    "from": 0
+                }
+            ],
+            "standardDeduction": 0,
+            "personalExemption": 0,
+            "credit": 0
+        },
+        "RI": {
+            "name": "Rhode Island",
+            "brackets": [
+                {
+                    "rate": 0.0375,
+                    "from": 0
+                },
+                {
+                    "rate": 0.0475,
+                    "from": 82050
+                },
+                {
+                    "rate": 0.0599,
+                    "from": 186450
+                }
+            ],
+            "standardDeduction": 22400,
+            "personalExemption": 10500,
+            "credit": 0
+        },
+        "SC": {
+            "name": "South Carolina",
+            "brackets": [
+                {
+                    "rate": 0,
+                    "from": 0
+                },
+                {
+                    "rate": 0.03,
+                    "from": 3640
+                },
+                {
+                    "rate": 0.06,
+                    "from": 18230
+                }
+            ],
+            "standardDeduction": 16700,
+            "personalExemption": 0,
+            "credit": 0
+        },
+        "SD": {
+            "name": "South Dakota",
+            "brackets": [],
+            "standardDeduction": 0,
+            "personalExemption": 0,
+            "credit": 0
+        },
+        "TN": {
+            "name": "Tennessee",
+            "brackets": [],
+            "standardDeduction": 0,
+            "personalExemption": 0,
+            "credit": 0
+        },
+        "TX": {
+            "name": "Texas",
+            "brackets": [],
+            "standardDeduction": 0,
+            "personalExemption": 0,
+            "credit": 0
+        },
+        "UT": {
+            "name": "Utah",
+            "brackets": [
+                {
+                    "rate": 0.045,
+                    "from": 0
+                }
+            ],
+            "standardDeduction": 0,
+            "personalExemption": 0,
+            "credit": 1932,
+            "note": "Utah uses a taxpayer credit instead of a standard deduction; its income phase-out is not modeled."
+        },
+        "VT": {
+            "name": "Vermont",
+            "brackets": [
+                {
+                    "rate": 0.0335,
+                    "from": 0
+                },
+                {
+                    "rate": 0.066,
+                    "from": 82500
+                },
+                {
+                    "rate": 0.076,
+                    "from": 199450
+                },
+                {
+                    "rate": 0.0875,
+                    "from": 304000
+                }
+            ],
+            "standardDeduction": 15300,
+            "personalExemption": 10600,
+            "credit": 0
+        },
+        "VA": {
+            "name": "Virginia",
+            "brackets": [
+                {
+                    "rate": 0.02,
+                    "from": 0
+                },
+                {
+                    "rate": 0.03,
+                    "from": 3000
+                },
+                {
+                    "rate": 0.05,
+                    "from": 5000
+                },
+                {
+                    "rate": 0.0575,
+                    "from": 17000
+                }
+            ],
+            "standardDeduction": 17500,
+            "personalExemption": 1860,
+            "credit": 0
+        },
+        "WA": {
+            "name": "Washington",
+            "brackets": [],
+            "standardDeduction": 0,
+            "personalExemption": 0,
+            "credit": 0,
+            "note": "Wages not taxed; WA taxes capital gains only."
+        },
+        "WV": {
+            "name": "West Virginia",
+            "brackets": [
+                {
+                    "rate": 0.0222,
+                    "from": 0
+                },
+                {
+                    "rate": 0.0296,
+                    "from": 10000
+                },
+                {
+                    "rate": 0.0333,
+                    "from": 25000
+                },
+                {
+                    "rate": 0.0444,
+                    "from": 40000
+                },
+                {
+                    "rate": 0.0482,
+                    "from": 60000
+                }
+            ],
+            "standardDeduction": 0,
+            "personalExemption": 4000,
+            "credit": 0
+        },
+        "WI": {
+            "name": "Wisconsin",
+            "brackets": [
+                {
+                    "rate": 0.035,
+                    "from": 0
+                },
+                {
+                    "rate": 0.044,
+                    "from": 20150
+                },
+                {
+                    "rate": 0.053,
+                    "from": 69260
+                },
+                {
+                    "rate": 0.0765,
+                    "from": 443630
+                }
+            ],
+            "standardDeduction": 25840,
+            "personalExemption": 1400,
+            "credit": 0
+        },
+        "WY": {
+            "name": "Wyoming",
+            "brackets": [],
+            "standardDeduction": 0,
+            "personalExemption": 0,
+            "credit": 0
+        },
+        "DC": {
+            "name": "District of Columbia",
+            "brackets": [
+                {
+                    "rate": 0.04,
+                    "from": 0
+                },
+                {
+                    "rate": 0.06,
+                    "from": 10000
+                },
+                {
+                    "rate": 0.065,
+                    "from": 40000
+                },
+                {
+                    "rate": 0.085,
+                    "from": 60000
+                },
+                {
+                    "rate": 0.0925,
+                    "from": 250000
+                },
+                {
+                    "rate": 0.0975,
+                    "from": 500000
+                },
+                {
+                    "rate": 0.1075,
+                    "from": 1000000
+                }
+            ],
+            "standardDeduction": 32200,
+            "personalExemption": 0,
+            "credit": 0
+        }
+    }
+}
