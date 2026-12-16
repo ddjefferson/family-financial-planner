@@ -5,3 +5,4 @@ export { federalData } from "./data.ts";
 export * from "./state-tax.ts";
 export * from "./va.ts";
 export * from "./occupations.ts";
+export * from "./rates.ts";

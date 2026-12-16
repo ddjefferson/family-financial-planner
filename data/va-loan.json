@@ -1,0 +1,11 @@
+{
+  "retrievedOn": "2026-12-15",
+  "effectiveDate": "2023-04-07",
+  "source": { "name": "VA.gov: VA funding fee and closing costs", "url": "https://www.va.gov/housing-assistance/home-loans/funding-fee-and-closing-costs/" },
+  "purchaseFundingFee": {
+    "firstUse": { "under5pct": 0.0215, "from5to10pct": 0.015, "tenPctOrMore": 0.0125 },
+    "afterFirstUse": { "under5pct": 0.033, "from5to10pct": 0.015, "tenPctOrMore": 0.0125 }
+  },
+  "exemptions": ["Veterans receiving VA compensation for a service-connected disability", "Veterans eligible for compensation who receive retirement or active-duty pay instead", "Surviving spouses receiving Dependency and Indemnity Compensation", "Service members with a pre-discharge claim rating before closing", "Active-duty members with a Purple Heart on or before closing"],
+  "note": "The fee is a percentage of the loan amount, not the purchase price."
+}
